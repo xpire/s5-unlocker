@@ -5,6 +5,7 @@ the scripts slice the builder code out of the page, evaluate it in node, and com
 what it produces.
 
 ```bash
+node tools/parity/firmware.mjs --dump …   # ground truth from a firmware dump (no camera)
 node tools/parity/geometry.mjs            # does every profile emit the right scaler geometry?
 node tools/parity/parity.mjs              # working tree vs origin/main
 node tools/parity/budget.mjs              # u32 / u16 / hook-window usage per profile
@@ -70,6 +71,34 @@ The installer has three fixed-size tables; overflowing them throws at apply time
 
 The copy blob (1072 B) is fixed by the RAM command buffer layout and is always fully
 used, so new runtime code has to fit inside the 288-byte hook window.
+
+## `firmware.mjs` — run against a real dump instead of a camera
+
+```bash
+node tools/parity/firmware.mjs --dump ~/dumps/program_postboot_after_official_v29.bin
+```
+
+Given the post-boot main-core dump (base `0x86280000`, the same `0x86…` view the
+installer patches) this verifies, offline:
+
+1. the exact stock halfword at every patch site the fix touches — the value preflight
+   compares against on the camera;
+2. the shared 5.9K readout record (`0x86FB300C/10`) and the stock 5.9K mode record
+   (`0x86A08CC8`);
+3. **liveness hazards**: it decodes the instructions that resume after a hook stub and
+   reports any that consume the condition flags (`b<cond>`, `it`) or use a register the
+   stub clobbers.
+
+(3) is the interesting one. The two VCL sites are followed by `bhs`, which reads flags
+set two instructions earlier — so a per-site `cmp`+`b` stub silently changes that
+branch. That finding is what demoted the per-site design in favour of the
+table-driven one; see `docs/plan-issue-12.md` §4b.
+
+The dump is not committed (30 MB). Any of these work as a source:
+
+* `git lfs` pull from the Lumix_S5 research repo,
+* `s5_raw_probe` dumps of the same region,
+* a decrypted `program.bin` loaded at `0x86280000`.
 
 ## `anchors.mjs` — do we have ground truth?
 

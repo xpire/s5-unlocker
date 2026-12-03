@@ -285,7 +285,53 @@ with respect to the number of sites.
 4. I-cache flush on every mode change adds latency to the mode-switch path; acceptable
    (once per selection, not per frame).
 
+## 4b. New finding: flag liveness (and why it matters for the design choice)
+
+Running `tools/parity/firmware.mjs` against a post-boot program dump
+(`program_postboot_after_official_v29.bin`, base `0x86280000`) turns the "we think
+this is safe" assumptions into facts:
+
+```
+patch sites (CinemaScope 24p)
+  0x8656E0E4  s3.w   F241 7000  OK
+      resume: 0x8656e0e8 str r0,[r5]  0x8656e0ea movw r0  0x8656e0ee b
+  0x8656E0EA  s3.h   F640 40F0  OK
+      resume: 0x8656e0ee b  0x8656e0f0 movw r0  0x8656e0f4 str r0,[r5]
+  0x866DF896  s4.w   F241 7000  OK
+  0x866DF89C  s4.h   F640 40F0  OK
+  0x877C1E9E  vcl.w  F241 7E00  OK
+      FLAG HAZARD: 0x877c1ea6 b<cond 0x2> reads the flags a hook stub would clobber
+  0x877C1EA2  vcl.h  F640 4BF0  OK
+      FLAG HAZARD: 0x877c1ea6 b<cond 0x2> reads the flags a hook stub would clobber
+```
+
+All six stock halfwords are confirmed byte-exact, so the preflight values are right.
+But **the two VCL sites are followed by a conditional branch** (`bhs`):
+
+```
+0x877C1E9C  lsrs r6, r5, #0x1c     ; sets flags
+0x877C1E9E  movw lr, #0x1700       ; <- site 1
+0x877C1EA2  movw fp, #0x0cf0       ; <- site 2
+0x877C1EA6  bhs  ...               ; consumes the flags set at 0x877C1E9C
+```
+
+A per-site stub (Design A) ends with `cmp` + `b`, so it destroys the very flags that
+`bhs` reads. That is a silent correctness bug in exactly the design that looked
+safest, and it is invisible without either a dump or a camera.
+
+The already-shipped CinemaScope 48p stubs have the same pattern at `0x866DF866`
+(`mov.w r0, #0xB80` then `b<cond 0x2>`), so this appears to be a pre-existing latent
+issue rather than something new — worth a separate look.
+
+**Consequence for the design choice:** Design B (§4) applies its writes from
+`hook_lut`, on a completely different path, and never executes inside the scaler, so
+it leaves APSR, `r0`, `r1` and `lr` untouched. Given the VCL hazard, **Design B is now
+the recommended implementation**, not just the one that fits the hook window.
+
 ## 5. Must confirm on hardware before coding
+
+**Most of this is now answered offline** — see §4b and `tools/parity/firmware.mjs`.
+What still needs the camera:
 
 ```bash
 ./s5_raw_probe ping
