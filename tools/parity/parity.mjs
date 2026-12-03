@@ -5,7 +5,11 @@
 //   node tools/parity/parity.mjs --baseline v2.0       # any git rev / tag
 //   node tools/parity/parity.mjs --quick --verbose
 //   node tools/parity/parity.mjs --page /tmp/candidate.html   # evaluate a WIP page
-//   node tools/parity/parity.mjs --rules R1,R2,R3             # CI subset (R4 = known bug)
+//   node tools/parity/parity.mjs --rules R1,R2,R3,R5          # CI subset (R4 = known bug)
+//
+// R5 flags writes into global tables (anything that is not code and not a per-mode
+// record). CinemaScope 48p writes the sensor timing preset at 0x870C628C, which is
+// not QID-gated; CinemaScope 24p does not.
 //
 // Rules
 //   R1  a profile with CinemaScope 24p and 48p OFF must be byte-identical
@@ -23,6 +27,7 @@ import path from 'path';
 import { loadInstaller } from './lib/page.mjs';
 import { GeometryModel, SITES_4K, QID_SWEEP } from './lib/geometry.mjs';
 import * as P from './lib/profiles.mjs';
+import { classify, PER_MODE_TABLES } from './lib/regions.mjs';
 
 const SCOPE_QID24 = 0xF1, SCOPE_QID48 = 0x9B;
 
@@ -47,12 +52,23 @@ const POLICY = {
   blob: true,
 };
 
+// Writes into global tables that every mode reads, i.e. not QID-gated and not a
+// per-mode record. These are listed rather than banned so the blast radius of
+// each feature stays visible in every run; adding one is a review decision.
+const ACCEPTED_GLOBAL = [
+  // sensor timing preset - written by CinemaScope 48p, read by every mode
+  { addr: 0x870C628C, feature: 'scope48', note: 'sensor timing preset 7 -> 4, not QID-gated (pre-existing)' },
+  { addr: 0x08AA58D4, feature: 'scope48', note: 'RAM mirror of the same preset (pre-existing)' },
+  // PAL 25p frame-rate/clock struct
+  { addr: 0x08AA65A4, feature: 'pal25',   note: 'PAL 25p clock struct field (pre-existing)' },
+];
+
 const argv = process.argv.slice(2);
 const arg = (n, d) => (argv.includes(n) ? argv[argv.indexOf(n) + 1] : d);
 const quick = argv.includes('--quick');
 const verbose = argv.includes('--verbose');
 const baselineRev = arg('--baseline', 'origin/main');
-const rules = new Set((arg('--rules', 'R1,R2,R3,R4')).split(',').map(x => x.trim().toUpperCase()));
+const rules = new Set((arg('--rules', 'R1,R2,R3,R4,R5')).split(',').map(x => x.trim().toUpperCase()));
 const on = (r) => rules.has(r);
 const repoPage = arg('--page', path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../docs/index.html'));
 
@@ -102,6 +118,7 @@ function snapshot(api, opts) {
 
 const fails = [];
 const stats = { profiles: 0, identical: 0, changed: 0, features: { scope24: 0, scope48: 0 } };
+const globalWrites = new Map();
 const seen = new Set();
 
 for (const p of P.all({ quick })) {
@@ -149,6 +166,25 @@ for (const p of P.all({ quick })) {
     }
   }
 
+  // ---- R5: no undeclared writes into global tables ------------------------
+  for (const [addr] of [...cur.raw.all32, ...cur.raw.all16]) {
+    const region = classify(addr);
+    if (PER_MODE_TABLES.has(region) || region === 'code') continue;
+    const k = region + ' 0x' + (addr >>> 0).toString(16);
+    globalWrites.set(k, (globalWrites.get(k) || 0) + 1);
+  }
+  if (on('R5')) {
+    const seen = new Set();
+    for (const [addr] of [...cur.raw.all32, ...cur.raw.all16]) {
+      const region = classify(addr);
+      if (PER_MODE_TABLES.has(region) || region === 'code') continue;
+      if (seen.has(addr >>> 0)) continue;
+      seen.add(addr >>> 0);
+      if (ACCEPTED_GLOBAL.some(g => g.addr === (addr >>> 0))) continue;
+      fails.push({ profile: P.key(p), rule: 'R5-global', detail: `${region} write at 0x${(addr >>> 0).toString(16)}` });
+    }
+  }
+
   // ---- R1: no change at all when both scopes are off ----------------------
   const identical = cur.u32 === base.u32 && cur.u16 === base.u16 &&
                     cur.hookSha === base.hookSha && cur.copySha === base.copySha;
@@ -185,6 +221,14 @@ for (const f of fails) byRule.set(f.rule, (byRule.get(f.rule) || 0) + 1);
 console.log(`\nbaseline ${baselineRev} -> working tree`);
 console.log(`profiles ${stats.profiles} (${stats.identical} identical, ${stats.changed} changed, ` +
             `${stats.features.scope24} scope24, ${stats.features.scope48} scope48)`);
+if (globalWrites.size) {
+  console.log('global (non-per-mode) writes:');
+  for (const [k, n] of [...globalWrites].sort()) {
+    const addr = parseInt(k.split(' ')[1], 16);
+    const acc = ACCEPTED_GLOBAL.find(g => g.addr === addr);
+    console.log(`  ${acc ? 'accepted' : 'UNDECLARED'}  ${k}${acc ? '  - ' + acc.note : ''}   (${n} profiles)`);
+  }
+}
 if (!fails.length) {
   console.log('parity: PASS');
 } else {

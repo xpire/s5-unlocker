@@ -54,10 +54,29 @@ Compares the working tree against a git revision (`--baseline`, default `origin/
 | `R1` | a profile with both scopes off must be **byte-identical** (patch sets, hook blob, copy blob) |
 | `R2` | a changed profile may only touch addresses in the `POLICY` allowlist at the top of the script |
 | `R3` | 48p geometry must be identical to the baseline for **every** profile and QID |
+| `R5` | no writes into global tables (anything that is not code and not a per-mode record) unless declared in `ACCEPTED_GLOBAL` |
 | `R4` | 5.9K geometry must follow the QID (the fix) |
 
-`--rules R1,R2,R3` runs the CI subset that must pass today; `R4` is the acceptance
+`--rules R1,R2,R3,R5` runs the CI subset that must pass today; `R4` is the acceptance
 criterion for the fix itself.
+
+R5 is the one that answers "what else does this feature touch?". Every run prints the
+inventory:
+
+```
+global (non-per-mode) writes:
+  accepted    ram-mirror 0x8aa58d4  - RAM mirror of the same preset (pre-existing)
+  accepted    ram-mirror 0x8aa65a4  - PAL 25p clock struct field (pre-existing)
+  accepted    sensor-preset-table 0x870c628c - sensor timing preset 7 -> 4, not QID-gated
+  UNDECLARED  sensor-preset-table 0x870c6290
+```
+
+`lib/regions.mjs` classifies an address as `code`, `mode-table`, `readout-records`,
+`t4-labels`, `sensor-preset-table`, `scratch`, `free-ram` or `ram-mirror`. Code and the
+per-mode tables are what a mode patch is *supposed* to touch; anything else has to be
+listed with a reason, which keeps someone from adding a global side effect unnoticed.
+CinemaScope 24p touches only code and per-mode tables; CinemaScope 48p also writes the
+sensor timing preset, which is exactly the kind of thing R5 exists to surface.
 
 ## `budget.mjs` — hard limits
 

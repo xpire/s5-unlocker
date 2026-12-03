@@ -16,10 +16,10 @@ jobs:
         with:
           node-version: 20
 
-      # R1 no collateral changes / R2 allowlist / R3 48p unchanged.
+      # R1 no collateral changes / R2 allowlist / R3 48p unchanged / R5 no ambient globals.
       # These must pass on every commit.
       - name: Patch-table parity
-        run: node tools/parity/parity.mjs --baseline origin/main --rules R1,R2,R3
+        run: node tools/parity/parity.mjs --baseline origin/main --rules R1,R2,R3,R5
 
       - name: Budget limits
         run: node tools/parity/budget.mjs

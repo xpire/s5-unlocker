@@ -65,6 +65,8 @@ def run(args, patch=(), stubs=()):
     for addr, val in args.setreg or []:
         name, v = val.split('=')
         mu.reg_write(REGS[name], int(v, 0))
+    if args.qid is not None:
+        mu.mem_write(0x08CC553A, bytes([args.qid & 0xFF, (args.qid >> 8) & 0xFF]))
     for addr, data in stubs:
         mu.mem_write(addr, data)
     for addr, hw in patch:
@@ -88,6 +90,10 @@ def main():
     ap.add_argument('--patch', action='append', default=[], help='addr=halfword, applied to the image')
     ap.add_argument('--stub', action='append', default=[], help='addr=hexbytes for called functions')
     ap.add_argument('--set', dest='setreg', action='append', default=[], help='reg=value before entry')
+    ap.add_argument('--qid', type=lambda s: int(s, 0), default=None,
+                    help='write this rec-quality id to 0x08CC553A before entry')
+    ap.add_argument('--expect', default=None,
+                    help='assert the reported register, e.g. --expect r4=0x29B; exit 1 otherwise')
     ap.add_argument('--count', type=int, default=2000)
     ap.add_argument('--compare', action='store_true', help='run stock first, then with --patch/--stub')
     args = ap.parse_args()
@@ -100,13 +106,24 @@ def main():
     if args.compare:
         rows = [('stock', (), stubs), ('patched', patches, stubs)]
 
+    last = None
     for label, p, s in rows:
         mu, err = run(args, p, s)
         if err:
             print(f'{label:8} error: {err}')
             continue
+        last = mu
         vals = '  '.join(f'{r}={mu.reg_read(REGS[r]):#06x}' for r in regs)
         print(f'{label:8} {vals}')
+
+    if args.expect:
+        reg, want = args.expect.split('=')
+        if last is None:
+            sys.exit('expected a value but the run failed')
+        got = last.reg_read(REGS[reg.lower()])
+        ok = got == int(want, 0)
+        print(f'expect   {reg.lower()} == {int(want,0):#06x} -> {"PASS" if ok else "FAIL"} (got {got:#06x})')
+        sys.exit(0 if ok else 1)
 
 
 if __name__ == '__main__':
