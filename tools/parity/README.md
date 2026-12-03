@@ -228,6 +228,30 @@ That last pair is the useful part: NTSC 6K Open Gate changes no bytes in the tab
 stream id. A regression like "PAL started writing the NTSC row" is visible here and
 nowhere else.
 
+## `emulate/qid_scan.py` — where does the firmware look at the active mode id?
+
+```bash
+pip install unicorn
+python3 tools/parity/emulate/qid_scan.py --dump ~/dumps/program_postboot_after_official_v29.bin --callers
+```
+
+Searching for `cmp rX, #qid` is hopeless — the id arrives through an accessor. In this
+firmware there is exactly **one** literal-pool entry holding `0x08CC553A`, and two
+`ldr` instructions use it, both inside `0x867E71DC..0x867E73CA`. That function has
+**16 callers**, which are the real mode-dependent decision points:
+
+```
+0x86560306 0x8656076e 0x86628ef8 0x86632662 0x86632b8e 0x866b4e86 0x86858d04
+0x8686a644 0x8686a6a2 0x86881042 0x868ab0e8 0x868ab6aa 0x868c2cb8 0x868c2d14
+0x86c90760 0x8751ae4e
+```
+
+`--emit golden/qid-readers.json` pins that discovery (readers + callers, with the dump
+hash); `--check` fails if a different firmware moves it. With `--qids` the script also
+runs the accessor under unicorn for each id and reports whether the control flow
+diverges — for this particular function it does not (the id is read as data), which is
+the correct answer and tells us the comparisons live at the 16 call sites.
+
 ## `anchors.mjs` — do we have ground truth?
 
 Every patch entry carries a `stock` value that the camera verifies before writing

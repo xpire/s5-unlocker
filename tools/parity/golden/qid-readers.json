@@ -1,0 +1,90 @@
+{
+  "callers": [
+    {
+      "call": "0x86560306",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x8656076e",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x86628ef8",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x86632662",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x86632b8e",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x866b4e86",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x86858d04",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x8686a644",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x8686a6a2",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x86881042",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x868ab0e8",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x868ab6aa",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x868c2cb8",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x868c2d14",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x86c90760",
+      "into": "0x867e71dc"
+    },
+    {
+      "call": "0x8751ae4e",
+      "into": "0x867e71dc"
+    }
+  ],
+  "literals": [
+    2256434316
+  ],
+  "note": "Where the firmware reads the active Rec Quality id. Regenerate with --emit.",
+  "qidWord": 147608890,
+  "readers": [
+    {
+      "function": "0x867e71dc..0x867e73ca",
+      "ldr": 2256433754,
+      "literal": 2256434316
+    },
+    {
+      "function": "0x867e71dc..0x867e73ca",
+      "ldr": 2256433788,
+      "literal": 2256434316
+    }
+  ],
+  "source": {
+    "base": 2250768384,
+    "file": "s5_program_postboot.bin",
+    "sha256": "d6e6ebc489d4749761f4b94b2cae458917e7f117582fded204cac00e5f7954cb"
+  }
+}
