@@ -147,6 +147,31 @@ runs the dispatcher, and prints the returned constant before and after a patch.
 `--entry` is the branch of interest: at `0x868251E0` the patch has no effect
 (`r4=0x27C` either way), at `0x868251EC` it does.
 
+## `modes.mjs` — semantic Rec Quality inventory
+
+```bash
+node tools/parity/modes.mjs --dump ~/dumps/program_postboot_after_official_v29.bin
+node tools/parity/modes.mjs --dump … --all     # every profile: which rows change
+```
+
+The tool never "adds a menu entry" at run time: Rec Quality is a fixed table of
+17 records (`stride 0x74` at `0x86A08A84`, `w@+0 h@+4 id@+8 bitrate@+0x28 den@+0x2C`)
+and each patch rewrites fields of specific records. This decodes the table from the
+dump, applies a profile's patch set, and diffs *records* rather than halfwords:
+
+```
+ntsc-scope24:        [ 7] 5888x3312 id=9 192M/den1001 -> 5952x2432 id=9 192M/den1001
+ntsc-scope48:        [15] 3840x2160 id=5 192M/den1001 -> 3840x1600 id=5 192M/den1001
+ntsc-both:           [ 7] … and [15] …          <- disjoint rows, cannot collide
+ntsc-og-6k:          (no mode-table change - stock already holds 5952x3968)
+pal-og-42k:          [ 0] 5952x3968 id=8 -> 4224x2816 id=7
+```
+
+That last pair is the useful part: NTSC 6K Open Gate changes no bytes in the table
+(the unlock only exposes an existing row), while PAL rewrites row 0 and changes its
+stream id. A regression like "PAL started writing the NTSC row" is visible here and
+nowhere else.
+
 ## `anchors.mjs` — do we have ground truth?
 
 Every patch entry carries a `stock` value that the camera verifies before writing
