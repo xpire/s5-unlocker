@@ -100,6 +100,34 @@ The dump is not committed (30 MB). Any of these work as a source:
 * `s5_raw_probe` dumps of the same region,
 * a decrypted `program.bin` loaded at `0x86280000`.
 
+## `emulate/dispatch_probe.py` — does the patch change anything at all?
+
+```bash
+pip install unicorn
+python3 tools/parity/emulate/dispatch_probe.py \
+    --dump ~/dumps/program_postboot_after_official_v29.bin \
+    --entry 0x868251EC --stop 0x868251F8 --reg r4 \
+    --stub 0x866B26E6=01207047 --patch 0x868251F6=0x249B --compare
+```
+
+```
+stock    r4=0x027d
+patched  r4=0x029b
+```
+
+Mode selection in this firmware is a set of small branchy functions that **return
+a mode constant**; many of the "unlock" patches just change that constant
+(`movw r4, #0x27D` → `#0x29B`). Whether a patch does anything therefore depends on
+*which branch* the mode you care about takes — which is exactly how the v2.0
+10-bit 120p patch (#11) shipped broken: right address, right stock byte, install
+succeeds, feature does nothing, because the edited `movw` sits on a branch the S&Q
+path never reaches.
+
+This probe maps the dump into unicorn, stubs the callees you do not care about,
+runs the dispatcher, and prints the returned constant before and after a patch.
+`--entry` is the branch of interest: at `0x868251E0` the patch has no effect
+(`r4=0x27C` either way), at `0x868251EC` it does.
+
 ## `anchors.mjs` — do we have ground truth?
 
 Every patch entry carries a `stock` value that the camera verifies before writing
