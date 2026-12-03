@@ -1,0 +1,23 @@
+{
+  "id": "scope48",
+  "title": "CinemaScope 48p",
+  "activeWhen": { "option": "scope48", "eq": true },
+  "owns": {
+    "modeRows": [14, 15],
+    "qids": [["0x9B", "CinemaScope 48p slot"]]
+  },
+  "expect": {
+    "modeRows": {
+      "15": { "h": 1600, "when": { "scope48Exact": false } },
+      "14": { "h": 1600, "when": { "scope48Exact": true } }
+    },
+    "geometry": {
+      "0x9B": { "h4k": ["1600", "1600", "1600", "800"] }
+    }
+  },
+  "allowedGlobals": [
+    { "addr": "0x870C628C", "why": "sensor timing preset 7 -> 4, not QID-gated, pre-existing" },
+    { "addr": "0x08AA58D4", "why": "RAM mirror of the same preset" }
+  ],
+  "notes": "Rows 14/15 are the UHD 4K rows; 48p repurposes one of them depending on 47.95 vs 48.00."
+}

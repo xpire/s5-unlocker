@@ -1,0 +1,54 @@
+{
+  "id": "scope24",
+  "title": "CinemaScope 24p",
+  "activeWhen": {
+    "option": "scope24",
+    "eq": true
+  },
+  "owns": {
+    "modeRows": [
+      6,
+      7
+    ],
+    "qids": [
+      [
+        "0xF1",
+        "CinemaScope 24p slot (shared with 5.9K 23.98p)"
+      ]
+    ],
+    "scaler": [
+      2253840612,
+      2253840618,
+      2255354006,
+      2255354012,
+      2273058462,
+      2273058466
+    ]
+  },
+  "expect": {
+    "modeRows": {
+      "7": {
+        "w": "scope24.w",
+        "h": "scope24.h",
+        "when": {
+          "scope24Mode": "scope_2398"
+        }
+      },
+      "6": {
+        "w": "scope24.w",
+        "h": "scope24.h",
+        "when": {
+          "scope24Mode": "scope_2400"
+        }
+      }
+    },
+    "geometry": {
+      "0xF1": {
+        "w59": "scope24.w",
+        "h59": "scope24.h"
+      }
+    }
+  },
+  "allowedGlobals": [],
+  "notes": "Rows 4 and 5 (5888x3312, ids 6/7) are the stock 5.9K 29.97/23.98 rows and must stay untouched: the 5.9K geometry the camera reads for them lives in shared scaler code, not in these rows."
+}

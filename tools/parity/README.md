@@ -5,6 +5,8 @@ the scripts slice the builder code out of the page, evaluate it in node, and com
 what it produces.
 
 ```bash
+node tools/parity/contracts.mjs           # every feature checked against its declared contract
+node tools/parity/inventory.mjs           # golden: all profiles' semantic outcome, frozen
 node tools/parity/firmware.mjs --dump …   # ground truth from a firmware dump (no camera)
 node tools/parity/geometry.mjs            # does every profile emit the right scaler geometry?
 node tools/parity/parity.mjs              # working tree vs origin/main
@@ -22,6 +24,60 @@ enabled, stock `5.9K 30p` records a broken frame. The installer rewrites the sha
 scaler immediates (`0x8656E0E4`, `0x8656E0EA`, `0x866DF896`, …) statically, so *every*
 mode that shares that branch inherits CinemaScope geometry. These tools make that
 class of mistake impossible to merge accidentally.
+
+## `contracts.mjs` — the framework
+
+Each feature declares what it is responsible for in `tools/parity/features/*.json`:
+
+```json
+{
+  "id": "scope24",
+  "activeWhen": { "option": "scope24", "eq": true },
+  "owns": {
+    "modeRows": [6, 7],
+    "qids": [["0xF1", "CinemaScope 24p slot"]],
+    "scaler": [2253840612, "…"]
+  },
+  "expect": {
+    "modeRows": { "7": { "w": "scope24.w", "h": "scope24.h", "when": { "scope24Mode": "scope_2398" } } },
+    "geometry": { "0xF1": { "w59": "scope24.w", "h59": "scope24.h" } }
+  },
+  "allowedGlobals": []
+}
+```
+
+One sentence covers the whole framework: **everything a contract does not claim must
+come out exactly as it was.** The runner then checks, for every profile:
+
+| rule | meaning |
+| --- | --- |
+| `C1-unowned-row` | a Rec Quality row no active contract owns changed |
+| `C2-row-value` | an owned row does not read what the contract says |
+| `C1/C3-geometry` | a scaler site emits something other than the contract (or stock) geometry for a QID |
+| `C4-global` | a write outside code / per-mode rows that no contract declared |
+
+Adding a feature means adding a file; every guarantee for every other feature is
+re-checked automatically. Contracts can reference `scope24.w`, `og.h`, `hevc.bits` etc.
+so the expectations stay readable.
+
+Current state: `C2` and `C4` pass for all 248 profiles — no unowned row moves and no
+undeclared global write. `C1/C3-geometry` fails with 1,344 findings, which is exactly
+issue #12; that is the acceptance test for the fix.
+
+## `inventory.mjs` — the golden
+
+`golden/mode-table.json` is the stock Rec Quality table decoded from a dump (with the
+dump hash recorded). `golden/inventory.json` freezes, for all 6,480 profiles, the pair
+*(Rec Quality row delta, scaler geometry per QID)* — one line per distinct outcome, so a
+300 KB file still diffs like a table.
+
+```bash
+node tools/parity/inventory.mjs            # compare
+node tools/parity/inventory.mjs --update   # regenerate after an intended change
+```
+
+A change that moves any profile's semantic outcome without a matching `--update` fails
+CI; the diff of that file *is* the behaviour change under review.
 
 ## `geometry.mjs` — behavioural check
 

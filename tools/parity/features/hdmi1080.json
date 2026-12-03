@@ -1,0 +1,9 @@
+{
+  "id": "hdmi1080",
+  "title": "Force 1080p HDMI",
+  "activeWhen": { "option": "hdmi1080", "eq": true },
+  "owns": { "modeRows": [], "qids": [] },
+  "expect": {},
+  "allowedGlobals": [],
+  "notes": "Monitoring path only."
+}

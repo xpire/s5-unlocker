@@ -1,0 +1,9 @@
+{
+  "id": "cinema_mode",
+  "title": "Cinema Mode (0% V-Log NR)",
+  "activeWhen": { "option": "cinema", "eq": true },
+  "owns": { "modeRows": [], "qids": [] },
+  "expect": {},
+  "allowedGlobals": [],
+  "notes": "Photo-style processing only. Must not touch Rec Quality rows, geometry or globals."
+}

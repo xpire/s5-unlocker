@@ -1,0 +1,46 @@
+{
+  "id": "open_gate",
+  "title": "Open Gate (always included)",
+  "activeWhen": {
+    "always": true
+  },
+  "owns": {
+    "modeRows": [
+      0,
+      1
+    ],
+    "qids": []
+  },
+  "expect": {
+    "modeRows": {
+      "0": {
+        "w": "og.w",
+        "h": "og.h",
+        "bits": "hevc.bits",
+        "when": {
+          "region": "ntsc",
+          "fps": "24.00p"
+        }
+      },
+      "0#pal": {
+        "w": "og.w",
+        "h": "og.h",
+        "bits": "hevc.bits",
+        "id": 7,
+        "when": {
+          "region": "pal"
+        }
+      },
+      "1": {
+        "w": "og.w",
+        "h": "og.h",
+        "bits": "hevc.bits",
+        "when": {
+          "region": "ntsc",
+          "fps": "23.98p"
+        }
+      }
+    }
+  },
+  "notes": "Stock already holds 5952x3968 in rows 0/1; the unlock exposes them and resizes for smaller OG sizes. NTSC 6K 23.98p changes no row at all."
+}

@@ -29,3 +29,12 @@ jobs:
       - name: 5.9K geometry (issue #12)
         continue-on-error: true
         run: node tools/parity/geometry.mjs
+
+      # Feature contracts: everything a contract does not claim must come out
+      # unchanged. C1/C2/C4 must hold today; C3 geometry is the #12 acceptance test.
+      - name: Feature contracts
+        continue-on-error: true
+        run: node tools/parity/contracts.mjs
+
+      - name: Semantic inventory (golden)
+        run: node tools/parity/inventory.mjs

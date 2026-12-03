@@ -1,0 +1,9 @@
+{
+  "id": "fhd120",
+  "title": "10-bit 1080p 120p slow motion (S&Q)",
+  "activeWhen": { "option": "region", "eq": "ntsc" },
+  "owns": { "modeRows": [], "qids": [["0x0026", "S&Q FHD 23.98p slot"]] },
+  "expect": {},
+  "allowedGlobals": [],
+  "notes": "Lives entirely in the S&Q code path; it must not touch the Rec Quality rows. The v2.0 regression here (#11) was a patch on the wrong dispatcher branch - byte checks pass, feature does nothing."
+}

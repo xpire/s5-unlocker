@@ -1,0 +1,28 @@
+{
+  "id": "pal25",
+  "title": "PAL 25.00p Open Gate clock",
+  "activeWhen": {
+    "option": "region",
+    "eq": "pal"
+  },
+  "owns": {
+    "modeRows": [
+      0
+    ],
+    "qids": []
+  },
+  "expect": {
+    "modeRows": {
+      "0#pal": {
+        "id": 7
+      }
+    }
+  },
+  "allowedGlobals": [
+    {
+      "addr": "0x08AA65A4",
+      "why": "PAL 25p clock struct field, pre-existing"
+    }
+  ],
+  "notes": "PAL rewrites row 0's stream id 8 -> 7 and reuses it at 25.00p."
+}
