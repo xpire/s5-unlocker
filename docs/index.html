@@ -3180,6 +3180,21 @@ SOFTWARE.
     }
   });
 
+  // Read-only debug surface: open index.html?...debug or ...#debug.
+  // Exposes the app's own read primitives (through the already-open connection) so a person or a rig can
+  // snapshot RAM before/after a change — save-hazard probing (docs/SAVE-HAZARD.md) and field checks —
+  // without a fourth re-implementation of the 0x9B/0x5C protocol. Deliberately read-only: no write
+  // primitive and no flash path is reachable from here.
+  if (/[?#]debug/.test(location.href)) {
+    window.s5dbg = {
+      readHalf, readU32, readBlock, readRange, classifyPb2, detectActiveTempRam, verifySignatures,
+      anchors: () => SIG_CHECKS.map(([a, w, n]) => [hex8(a), w.map(h => hex4(h).slice(2).toUpperCase()).join(' '), n]),
+      ranges: { pb2Slot: PB2_RAM_BASE, pb2Len: PB2_SIZE, hook: HOOK_ADDR, recFlags: REC_FLAGS_ADDR },
+      snapshot: async (base, len) => Array.from(await readRange(base, len, () => {})),
+    };
+    console.log('s5dbg: read-only debug surface ready (window.s5dbg)');
+  }
+
   setUi('disclaimer', 'Waiting');
 })();
 </script>

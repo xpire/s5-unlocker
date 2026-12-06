@@ -55,6 +55,16 @@ S5 Unlocker connects to the camera via USB-C in Chrome or Edge on a Mac, Windows
 ### BMCC 6K Matching LUTs
 John Druzbik ([johndruzbik.com](https://johndruzbik.com/blog/five-camera-color-matrix-remapping/)) created a free set of BMCC 6K matching LUTs for use when matching the S5 to the BMCC 6K. Visit his website to view the comparisons and read about the LUT creation process.
 
+### Address Guardrail (for contributors)
+
+Every address the installer writes lives in a reviewed map (`docs/ADDRESS-MAP.md`, generated from
+`docs/index.html`), and `tools/patch-guard.mjs` fails CI if a build introduces a write site outside it
+or inside a forbidden / tool-reserved / save-hazard range. If you add a mode, run
+`node tools/patch-guard.mjs update && node tools/patch-guard.mjs md` and keep the regenerated files in
+the commit — the manifest diff is the review. A ready-made GitHub Actions job for both commands ships
+at `tools/ci/address-guard.yml` (move it into `.github/workflows/` to switch it on). Why an allow-list rather than a block-list, and how to
+grow the save-hazard map with a ~15-minute read-only probe: [`docs/SAVE-HAZARD.md`](docs/SAVE-HAZARD.md).
+
 ## Credits & Links
 
 An independent open-source project by [Riley Deacon](https://rileydeacon.com). Special thanks to **John Druzbik** ([johndruzbik.com](https://johndruzbik.com)) for contributing to 0% NR & Sharpening and **Shueib Dahir** for PAL testing.

@@ -1,0 +1,26 @@
+# To enable CI: `git mv tools/ci/address-guard.yml .github/workflows/address-guard.yml`.
+# Kept here so this PR can be pushed by a token without the `workflow` scope; move it in a
+# follow-up commit (or a maintainer commit) once you want it running.
+name: address guard
+# Keeps every write site the installer performs inside the reviewed address map, and refuses
+# addresses in the forbidden / tool-reserved / save-hazard-quarantine ranges.
+# See docs/SAVE-HAZARD.md for the model and docs/ADDRESS-MAP.md for the current map.
+on:
+  pull_request:
+    paths: ['docs/index.html', 'tools/**', '.github/workflows/address-guard.yml']
+  push:
+    branches: [main]
+    paths: ['docs/index.html', 'tools/**']
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: check the address map
+        run: node tools/patch-guard.mjs check docs/index.html
+      - name: prove the guard is still detective
+        run: node tools/patch-guard.mjs selftest docs/index.html
