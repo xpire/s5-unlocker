@@ -1,0 +1,2357 @@
+{
+ "dump": {
+  "path": "/var/home/xpirep/dev/research/lumix-unlockers/repos/Lumix_S5/dumps/program_0x86280000.bin",
+  "size": 30932992,
+  "sha256": "7ae165083396d4c9213f7a1c019ac56823d0ed4196fa14b8eb25e553a45a21e4"
+ },
+ "modeTable": {
+  "start": "0x06FC0280",
+  "stride": 12,
+  "entries": [
+   {
+    "addr": "0x06FC0280",
+    "recPtr": "0x06FB6668",
+    "class": 1,
+    "fpsx100": 2997
+   },
+   {
+    "addr": "0x06FC028C",
+    "recPtr": "0x06FB66A4",
+    "class": 1,
+    "fpsx100": 2500
+   },
+   {
+    "addr": "0x06FC0298",
+    "recPtr": "0x06FB66E0",
+    "class": 1,
+    "fpsx100": 2398
+   },
+   {
+    "addr": "0x06FC02A4",
+    "recPtr": "0x06FB671C",
+    "class": 1,
+    "fpsx100": 2400
+   },
+   {
+    "addr": "0x06FC02B0",
+    "recPtr": "0x06FB6758",
+    "class": 2,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC02BC",
+    "recPtr": "0x06FB7244",
+    "class": 2,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC02C8",
+    "recPtr": "0x06FB7280",
+    "class": 2,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC02D4",
+    "recPtr": "0x06FB72BC",
+    "class": 2,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC02E0",
+    "recPtr": "0x06FB72F8",
+    "class": 3,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC02EC",
+    "recPtr": "0x06FB7DE4",
+    "class": 3,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC02F8",
+    "recPtr": "0x06FB7E20",
+    "class": 3,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC0304",
+    "recPtr": "0x06FB7E5C",
+    "class": 3,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC0310",
+    "recPtr": "0x06FB7E98",
+    "class": 4,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC031C",
+    "recPtr": "0x06FB8464",
+    "class": 4,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC0328",
+    "recPtr": "0x06FB84A0",
+    "class": 5,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0334",
+    "recPtr": "0x06FB8A6C",
+    "class": 6,
+    "fpsx100": 23977
+   },
+   {
+    "addr": "0x06FC0340",
+    "recPtr": "0x06FBA0F8",
+    "class": 6,
+    "fpsx100": 11988
+   },
+   {
+    "addr": "0x06FC034C",
+    "recPtr": "0x06FBA134",
+    "class": 6,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0358",
+    "recPtr": "0x06FBA170",
+    "class": 7,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0364",
+    "recPtr": "0x06FBA4AC",
+    "class": 8,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0370",
+    "recPtr": "0x06FBAA78",
+    "class": 8,
+    "fpsx100": 11988
+   },
+   {
+    "addr": "0x06FC037C",
+    "recPtr": "0x06FBAAB4",
+    "class": 8,
+    "fpsx100": 11909
+   },
+   {
+    "addr": "0x06FC0388",
+    "recPtr": "0x06FBAAF0",
+    "class": 8,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC0394",
+    "recPtr": "0x06FBAB2C",
+    "class": 8,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC03A0",
+    "recPtr": "0x06FBAB68",
+    "class": 8,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC03AC",
+    "recPtr": "0x06FBABA4",
+    "class": 9,
+    "fpsx100": 47952
+   },
+   {
+    "addr": "0x06FC03B8",
+    "recPtr": "0x06FBD140",
+    "class": 10,
+    "fpsx100": 2997
+   },
+   {
+    "addr": "0x06FC03C4",
+    "recPtr": "0x06FBD47C",
+    "class": 10,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC03D0",
+    "recPtr": "0x06FBD4B8",
+    "class": 10,
+    "fpsx100": 3467
+   },
+   {
+    "addr": "0x06FC03DC",
+    "recPtr": "0x06FBD4F4",
+    "class": 11,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC03E8",
+    "recPtr": "0x06FBDD50",
+    "class": 11,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC03F4",
+    "recPtr": "0x06FBDD8C",
+    "class": 11,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC0400",
+    "recPtr": "0x06FBDDC8",
+    "class": 11,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC040C",
+    "recPtr": "0x06FBDE04",
+    "class": 12,
+    "fpsx100": 2997
+   },
+   {
+    "addr": "0x06FC0418",
+    "recPtr": "0x06FBF4F0",
+    "class": 12,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC0424",
+    "recPtr": "0x06FBF52C",
+    "class": 12,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC0430",
+    "recPtr": "0x06FBF568",
+    "class": 12,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC043C",
+    "recPtr": "0x06FBF5A4",
+    "class": 13,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0448",
+    "recPtr": "0x06FC00F8",
+    "class": 13,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC0454",
+    "recPtr": "0x06FC0134",
+    "class": 13,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC0460",
+    "recPtr": "0x06FC0170",
+    "class": 13,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC046C",
+    "recPtr": "0x06FC01AC",
+    "class": 14,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0478",
+    "recPtr": "0x06FBE8F0",
+    "class": 14,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC0484",
+    "recPtr": "0x06FBE92C",
+    "class": 14,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC0490",
+    "recPtr": "0x06FBE968",
+    "class": 14,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC049C",
+    "recPtr": "0x06FBE9A4",
+    "class": 5,
+    "fpsx100": 11988
+   },
+   {
+    "addr": "0x06FC04A8",
+    "recPtr": "0x06FB8AA8",
+    "class": 17,
+    "fpsx100": 11988
+   },
+   {
+    "addr": "0x06FC04B4",
+    "recPtr": "0x06FB9B2C",
+    "class": 15,
+    "fpsx100": 17982
+   },
+   {
+    "addr": "0x06FC04C0",
+    "recPtr": "0x06FB9074",
+    "class": 15,
+    "fpsx100": 15000
+   },
+   {
+    "addr": "0x06FC04CC",
+    "recPtr": "0x06FB90B0",
+    "class": 16,
+    "fpsx100": 11988
+   },
+   {
+    "addr": "0x06FC04D8",
+    "recPtr": "0x06FB96AC",
+    "class": 16,
+    "fpsx100": 10000
+   },
+   {
+    "addr": "0x06FC04E4",
+    "recPtr": "0x06FB96E8",
+    "class": 16,
+    "fpsx100": 14985
+   },
+   {
+    "addr": "0x06FC04F0",
+    "recPtr": "0x06FB9724",
+    "class": 16,
+    "fpsx100": 12500
+   },
+   {
+    "addr": "0x06FC04FC",
+    "recPtr": "0x06FB9760",
+    "class": 18,
+    "fpsx100": 5994
+   },
+   {
+    "addr": "0x06FC0508",
+    "recPtr": "0x06FBCF80",
+    "class": 18,
+    "fpsx100": 5000
+   },
+   {
+    "addr": "0x06FC0514",
+    "recPtr": "0x06FBCFBC",
+    "class": 18,
+    "fpsx100": 4795
+   },
+   {
+    "addr": "0x06FC0520",
+    "recPtr": "0x06FBCFF8",
+    "class": 18,
+    "fpsx100": 4800
+   },
+   {
+    "addr": "0x06FC052C",
+    "recPtr": "0x06FBD034",
+    "class": 19,
+    "fpsx100": 17982
+   },
+   {
+    "addr": "0x06FC0538",
+    "recPtr": "0x06FBB170",
+    "class": 19,
+    "fpsx100": 15000
+   },
+   {
+    "addr": "0x06FC0544",
+    "recPtr": "0x06FBB1AC",
+    "class": 20,
+    "fpsx100": 14985
+   },
+   {
+    "addr": "0x06FC0550",
+    "recPtr": "0x06FBB7A8",
+    "class": 20,
+    "fpsx100": 12500
+   },
+   {
+    "addr": "0x06FC055C",
+    "recPtr": "0x06FBB7E4",
+    "class": 21,
+    "fpsx100": 14985
+   },
+   {
+    "addr": "0x06FC0568",
+    "recPtr": "0x06FBBE40",
+    "class": 21,
+    "fpsx100": 12500
+   },
+   {
+    "addr": "0x06FC0574",
+    "recPtr": "0x06FBBE7C",
+    "class": 22,
+    "fpsx100": 11988
+   },
+   {
+    "addr": "0x06FC0580",
+    "recPtr": "0x06FBC458",
+    "class": 22,
+    "fpsx100": 10000
+   },
+   {
+    "addr": "0x06FC058C",
+    "recPtr": "0x06FBC494",
+    "class": 23,
+    "fpsx100": 0
+   },
+   {
+    "addr": "0x06FC0598",
+    "recPtr": "0x06FB8464",
+    "class": 18,
+    "fpsx100": 3200
+   }
+  ]
+ },
+ "fpsx100Set": [
+  0,
+  2398,
+  2400,
+  2500,
+  2997,
+  3200,
+  3467,
+  4795,
+  4800,
+  5000,
+  5994,
+  10000,
+  11909,
+  11988,
+  12500,
+  14985,
+  15000,
+  17982,
+  23977,
+  47952
+ ],
+ "records": {
+  "0x06FB6668": {
+   "clk": 1296000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC0280"
+   ]
+  },
+  "0x06FB66A4": {
+   "clk": 1296000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x06FB5BEC",
+   "entryAddrs": [
+    "0x06FC028C"
+   ]
+  },
+  "0x06FB66E0": {
+   "clk": 1296000,
+   "divLow": 540,
+   "divHigh": 540,
+   "rowPtr": "0x06FB5E7C",
+   "entryAddrs": [
+    "0x06FC0298"
+   ]
+  },
+  "0x06FB671C": {
+   "clk": 1296000,
+   "divLow": 631,
+   "divHigh": 632,
+   "rowPtr": "0x06FB610C",
+   "entryAddrs": [
+    "0x06FC02A4"
+   ]
+  },
+  "0x06FB6758": {
+   "clk": 1296000,
+   "divLow": 540,
+   "divHigh": 540,
+   "rowPtr": "0x06FB639C",
+   "entryAddrs": [
+    "0x06FC02B0"
+   ]
+  },
+  "0x06FB7244": {
+   "clk": 1296000,
+   "divLow": 515,
+   "divHigh": 505,
+   "rowPtr": "0x06FB6804",
+   "entryAddrs": [
+    "0x06FC02BC"
+   ]
+  },
+  "0x06FB7280": {
+   "clk": 1296000,
+   "divLow": 540,
+   "divHigh": 540,
+   "rowPtr": "0x06FB6A94",
+   "entryAddrs": [
+    "0x06FC02C8"
+   ]
+  },
+  "0x06FB72BC": {
+   "clk": 1296000,
+   "divLow": 522,
+   "divHigh": 518,
+   "rowPtr": "0x06FB6D24",
+   "entryAddrs": [
+    "0x06FC02D4"
+   ]
+  },
+  "0x06FB72F8": {
+   "clk": 1296000,
+   "divLow": 532,
+   "divHigh": 528,
+   "rowPtr": "0x06FB6FB4",
+   "entryAddrs": [
+    "0x06FC02E0"
+   ]
+  },
+  "0x06FB7DE4": {
+   "clk": 1296000,
+   "divLow": 429,
+   "divHigh": 429,
+   "rowPtr": "0x06FB73A4",
+   "entryAddrs": [
+    "0x06FC02EC"
+   ]
+  },
+  "0x06FB7E20": {
+   "clk": 1296000,
+   "divLow": 432,
+   "divHigh": 432,
+   "rowPtr": "0x06FB7634",
+   "entryAddrs": [
+    "0x06FC02F8"
+   ]
+  },
+  "0x06FB7E5C": {
+   "clk": 1296000,
+   "divLow": 470,
+   "divHigh": 478,
+   "rowPtr": "0x06FB78C4",
+   "entryAddrs": [
+    "0x06FC0304"
+   ]
+  },
+  "0x06FB7E98": {
+   "clk": 1296000,
+   "divLow": 450,
+   "divHigh": 450,
+   "rowPtr": "0x06FB7B54",
+   "entryAddrs": [
+    "0x06FC0310"
+   ]
+  },
+  "0x06FB8464": {
+   "clk": 324000,
+   "divLow": 675,
+   "divHigh": 675,
+   "rowPtr": "0x06FB7F44",
+   "entryAddrs": [
+    "0x06FC031C",
+    "0x06FC0598"
+   ]
+  },
+  "0x06FB84A0": {
+   "clk": 324000,
+   "divLow": 625,
+   "divHigh": 625,
+   "rowPtr": "0x06FB81D4",
+   "entryAddrs": [
+    "0x06FC0328"
+   ]
+  },
+  "0x06FB8A6C": {
+   "clk": 324000,
+   "divLow": 675,
+   "divHigh": 675,
+   "rowPtr": "0x06FB854C",
+   "entryAddrs": [
+    "0x06FC0334"
+   ]
+  },
+  "0x06FB8AA8": {
+   "clk": 648000,
+   "divLow": 412,
+   "divHigh": 412,
+   "rowPtr": "0x06FB87DC",
+   "entryAddrs": [
+    "0x06FC04A8"
+   ]
+  },
+  "0x06FB9074": {
+   "clk": 648000,
+   "divLow": 385,
+   "divHigh": 385,
+   "rowPtr": "0x06FB8B54",
+   "entryAddrs": [
+    "0x06FC04C0"
+   ]
+  },
+  "0x06FB90B0": {
+   "clk": 648000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FB8DE4",
+   "entryAddrs": [
+    "0x06FC04CC"
+   ]
+  },
+  "0x06FB96AC": {
+   "clk": 648000,
+   "divLow": 413,
+   "divHigh": 420,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC04D8"
+   ]
+  },
+  "0x06FB96E8": {
+   "clk": 648000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC04E4"
+   ]
+  },
+  "0x06FB9724": {
+   "clk": 648000,
+   "divLow": 378,
+   "divHigh": 378,
+   "rowPtr": "0x06FB918C",
+   "entryAddrs": [
+    "0x06FC04F0"
+   ]
+  },
+  "0x06FB9760": {
+   "clk": 648000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FB941C",
+   "entryAddrs": [
+    "0x06FC04FC"
+   ]
+  },
+  "0x06FB9B2C": {
+   "clk": 648000,
+   "divLow": 397,
+   "divHigh": 397,
+   "rowPtr": "0x06FB989C",
+   "entryAddrs": [
+    "0x06FC04B4"
+   ]
+  },
+  "0x06FBA0F8": {
+   "clk": 648000,
+   "divLow": 391,
+   "divHigh": 391,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC0340"
+   ]
+  },
+  "0x06FBA134": {
+   "clk": 648000,
+   "divLow": 410,
+   "divHigh": 410,
+   "rowPtr": "0x06FB9BD8",
+   "entryAddrs": [
+    "0x06FC034C"
+   ]
+  },
+  "0x06FBA170": {
+   "clk": 324000,
+   "divLow": 585,
+   "divHigh": 585,
+   "rowPtr": "0x06FB9E68",
+   "entryAddrs": [
+    "0x06FC0358"
+   ]
+  },
+  "0x06FBA4AC": {
+   "clk": 648000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x06FBA21C",
+   "entryAddrs": [
+    "0x06FC0364"
+   ]
+  },
+  "0x06FBAA78": {
+   "clk": 648000,
+   "divLow": 429,
+   "divHigh": 429,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC0370"
+   ]
+  },
+  "0x06FBAAB4": {
+   "clk": 1296000,
+   "divLow": 397,
+   "divHigh": 397,
+   "rowPtr": "0x06FBA558",
+   "entryAddrs": [
+    "0x06FC037C"
+   ]
+  },
+  "0x06FBAAF0": {
+   "clk": 1296000,
+   "divLow": 372,
+   "divHigh": 372,
+   "rowPtr": "0x06FBA7E8",
+   "entryAddrs": [
+    "0x06FC0388"
+   ]
+  },
+  "0x06FBAB2C": {
+   "clk": 648000,
+   "divLow": 450,
+   "divHigh": 450,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC0394"
+   ]
+  },
+  "0x06FBAB68": {
+   "clk": 648000,
+   "divLow": 470,
+   "divHigh": 478,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC03A0"
+   ]
+  },
+  "0x06FBABA4": {
+   "clk": 648000,
+   "divLow": 450,
+   "divHigh": 450,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC03AC"
+   ]
+  },
+  "0x06FBB170": {
+   "clk": 1296000,
+   "divLow": 385,
+   "divHigh": 385,
+   "rowPtr": "0x06FBAC50",
+   "entryAddrs": [
+    "0x06FC0538"
+   ]
+  },
+  "0x06FBB1AC": {
+   "clk": 1296000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FBAEE0",
+   "entryAddrs": [
+    "0x06FC0544"
+   ]
+  },
+  "0x06FBB7A8": {
+   "clk": 1296000,
+   "divLow": 378,
+   "divHigh": 378,
+   "rowPtr": "0x06FBB288",
+   "entryAddrs": [
+    "0x06FC0550"
+   ]
+  },
+  "0x06FBB7E4": {
+   "clk": 1296000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FBB518",
+   "entryAddrs": [
+    "0x06FC055C"
+   ]
+  },
+  "0x06FBBE40": {
+   "clk": 1296000,
+   "divLow": 378,
+   "divHigh": 378,
+   "rowPtr": "0x06FBB920",
+   "entryAddrs": [
+    "0x06FC0568"
+   ]
+  },
+  "0x06FBBE7C": {
+   "clk": 1296000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FBBBB0",
+   "entryAddrs": [
+    "0x06FC0574"
+   ]
+  },
+  "0x06FBC458": {
+   "clk": 1296000,
+   "divLow": 409,
+   "divHigh": 409,
+   "rowPtr": "0x06FBBF38",
+   "entryAddrs": [
+    "0x06FC0580"
+   ]
+  },
+  "0x06FBC494": {
+   "clk": 1296000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FBC1C8",
+   "entryAddrs": [
+    "0x06FC058C"
+   ]
+  },
+  "0x06FBCF80": {
+   "clk": 648000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x06FBC540",
+   "entryAddrs": [
+    "0x06FC0508"
+   ]
+  },
+  "0x06FBCFBC": {
+   "clk": 648000,
+   "divLow": 540,
+   "divHigh": 540,
+   "rowPtr": "0x06FBC7D0",
+   "entryAddrs": [
+    "0x06FC0514"
+   ]
+  },
+  "0x06FBCFF8": {
+   "clk": 648000,
+   "divLow": 522,
+   "divHigh": 518,
+   "rowPtr": "0x06FBCA60",
+   "entryAddrs": [
+    "0x06FC0520"
+   ]
+  },
+  "0x06FBD034": {
+   "clk": 648000,
+   "divLow": 625,
+   "divHigh": 625,
+   "rowPtr": "0x06FBCCF0",
+   "entryAddrs": [
+    "0x06FC052C"
+   ]
+  },
+  "0x06FBD140": {
+   "clk": 648000,
+   "divLow": 377,
+   "divHigh": 400,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC03B8"
+   ]
+  },
+  "0x06FBD47C": {
+   "clk": 1296000,
+   "divLow": 495,
+   "divHigh": 495,
+   "rowPtr": "0x06FBD1EC",
+   "entryAddrs": [
+    "0x06FC03C4"
+   ]
+  },
+  "0x06FBD4B8": {
+   "clk": 1296000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC03D0"
+   ]
+  },
+  "0x06FBD4F4": {
+   "clk": 1296000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC03DC"
+   ]
+  },
+  "0x06FBDD50": {
+   "clk": 1296000,
+   "divLow": 495,
+   "divHigh": 495,
+   "rowPtr": "0x06FBD5A0",
+   "entryAddrs": [
+    "0x06FC03E8"
+   ]
+  },
+  "0x06FBDD8C": {
+   "clk": 1296000,
+   "divLow": 500,
+   "divHigh": 500,
+   "rowPtr": "0x06FBD830",
+   "entryAddrs": [
+    "0x06FC03F4"
+   ]
+  },
+  "0x06FBDDC8": {
+   "clk": 1296000,
+   "divLow": 515,
+   "divHigh": 503,
+   "rowPtr": "0x06FBDAC0",
+   "entryAddrs": [
+    "0x06FC0400"
+   ]
+  },
+  "0x06FBDE04": {
+   "clk": 1296000,
+   "divLow": 494,
+   "divHigh": 490,
+   "rowPtr": "0x0",
+   "entryAddrs": [
+    "0x06FC040C"
+   ]
+  },
+  "0x06FBE8F0": {
+   "clk": 1296000,
+   "divLow": 429,
+   "divHigh": 429,
+   "rowPtr": "0x06FBDEB0",
+   "entryAddrs": [
+    "0x06FC0478"
+   ]
+  },
+  "0x06FBE92C": {
+   "clk": 1296000,
+   "divLow": 400,
+   "divHigh": 400,
+   "rowPtr": "0x06FBE140",
+   "entryAddrs": [
+    "0x06FC0484"
+   ]
+  },
+  "0x06FBE968": {
+   "clk": 1296000,
+   "divLow": 470,
+   "divHigh": 478,
+   "rowPtr": "0x06FBE3D0",
+   "entryAddrs": [
+    "0x06FC0490"
+   ]
+  },
+  "0x06FBE9A4": {
+   "clk": 1296000,
+   "divLow": 375,
+   "divHigh": 375,
+   "rowPtr": "0x06FBE660",
+   "entryAddrs": [
+    "0x06FC049C"
+   ]
+  },
+  "0x06FBF4F0": {
+   "clk": 1296000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x06FBEAB0",
+   "entryAddrs": [
+    "0x06FC0418"
+   ]
+  },
+  "0x06FBF52C": {
+   "clk": 1296000,
+   "divLow": 527,
+   "divHigh": 529,
+   "rowPtr": "0x06FBED40",
+   "entryAddrs": [
+    "0x06FC0424"
+   ]
+  },
+  "0x06FBF568": {
+   "clk": 1296000,
+   "divLow": 522,
+   "divHigh": 518,
+   "rowPtr": "0x06FBEFD0",
+   "entryAddrs": [
+    "0x06FC0430"
+   ]
+  },
+  "0x06FBF5A4": {
+   "clk": 1296000,
+   "divLow": 544,
+   "divHigh": 556,
+   "rowPtr": "0x06FBF260",
+   "entryAddrs": [
+    "0x06FC043C"
+   ]
+  },
+  "0x06FC00F8": {
+   "clk": 1296000,
+   "divLow": 525,
+   "divHigh": 525,
+   "rowPtr": "0x06FBF6B8",
+   "entryAddrs": [
+    "0x06FC0448"
+   ]
+  },
+  "0x06FC0134": {
+   "clk": 1296000,
+   "divLow": 540,
+   "divHigh": 540,
+   "rowPtr": "0x06FBF948",
+   "entryAddrs": [
+    "0x06FC0454"
+   ]
+  },
+  "0x06FC0170": {
+   "clk": 1296000,
+   "divLow": 522,
+   "divHigh": 518,
+   "rowPtr": "0x06FBFBD8",
+   "entryAddrs": [
+    "0x06FC0460"
+   ]
+  },
+  "0x06FC01AC": {
+   "clk": 1296000,
+   "divLow": 544,
+   "divHigh": 556,
+   "rowPtr": "0x06FBFE68",
+   "entryAddrs": [
+    "0x06FC046C"
+   ]
+  }
+ },
+ "rows": {
+  "0x06FB5BEC": {
+   "hdr": "0x1002",
+   "fpsField": 30,
+   "vField170": 2049,
+   "vField174": 2574,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB5E7C": {
+   "hdr": "0x1002",
+   "fpsField": 25,
+   "vField170": 2049,
+   "vField174": 3000,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FB610C": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 2049,
+   "vField174": 2677,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB639C": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 2049,
+   "vField174": 3125,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB6804": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 1128,
+   "vField174": 1312,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB6A94": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 1128,
+   "vField174": 1500,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FB6D24": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1128,
+   "vField174": 3236,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB6FB4": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1128,
+   "vField174": 3172,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB73A4": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 1132,
+   "vField174": 1575,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB7634": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 1132,
+   "vField174": 1875,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FB78C4": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1132,
+   "vField174": 3594,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB7B54": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1132,
+   "vField174": 3750,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FB7F44": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 672,
+   "vField174": 1001,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FB81D4": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 672,
+   "vField174": 1296,
+   "pxPerLineField140": 4257,
+   "cls": 1118465
+  },
+  "0x06FB854C": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 672,
+   "vField174": 1001,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FB87DC": {
+   "hdr": "0x1001",
+   "fpsField": 120,
+   "vField170": 1344,
+   "vField174": 1640,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FB8B54": {
+   "hdr": "0x1001",
+   "fpsField": 180,
+   "vField170": 936,
+   "vField174": 1170,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FB8DE4": {
+   "hdr": "0x1001",
+   "fpsField": 150,
+   "vField170": 936,
+   "vField174": 1440,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FB918C": {
+   "hdr": "0x1001",
+   "fpsField": 150,
+   "vField170": 1140,
+   "vField174": 1440,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FB941C": {
+   "hdr": "0x1001",
+   "fpsField": 125,
+   "vField170": 1140,
+   "vField174": 1728,
+   "pxPerLineField140": 4257,
+   "cls": 1118469
+  },
+  "0x06FB989C": {
+   "hdr": "0x1001",
+   "fpsField": 120,
+   "vField170": 1140,
+   "vField174": 1702,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FB9BD8": {
+   "hdr": "0x1001",
+   "fpsField": 120,
+   "vField170": 678,
+   "vField174": 1648,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FB9E68": {
+   "hdr": "0x1001",
+   "fpsField": 60,
+   "vField170": 1344,
+   "vField174": 2310,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FBA21C": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 1008,
+   "vField174": 1287,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBA558": {
+   "hdr": "0x1009",
+   "fpsField": 120,
+   "vField170": 850,
+   "vField174": 851,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FBA7E8": {
+   "hdr": "0x1009",
+   "fpsField": 120,
+   "vField170": 850,
+   "vField174": 908,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBAC50": {
+   "hdr": "0x1001",
+   "fpsField": 180,
+   "vField170": 936,
+   "vField174": 1170,
+   "pxPerLineField140": 4241,
+   "cls": 1118469
+  },
+  "0x06FBAEE0": {
+   "hdr": "0x1001",
+   "fpsField": 150,
+   "vField170": 936,
+   "vField174": 1440,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBB288": {
+   "hdr": "0x1001",
+   "fpsField": 150,
+   "vField170": 1096,
+   "vField174": 1430,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBB518": {
+   "hdr": "0x1001",
+   "fpsField": 125,
+   "vField170": 1096,
+   "vField174": 1728,
+   "pxPerLineField140": 4257,
+   "cls": 1118465
+  },
+  "0x06FBB920": {
+   "hdr": "0x1001",
+   "fpsField": 150,
+   "vField170": 1136,
+   "vField174": 1430,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBBBB0": {
+   "hdr": "0x1001",
+   "fpsField": 125,
+   "vField170": 1136,
+   "vField174": 1728,
+   "pxPerLineField140": 4257,
+   "cls": 1118465
+  },
+  "0x06FBBF38": {
+   "hdr": "0x1001",
+   "fpsField": 120,
+   "vField170": 1192,
+   "vField174": 1652,
+   "pxPerLineField140": 4241,
+   "cls": 2232838
+  },
+  "0x06FBC1C8": {
+   "hdr": "0x1001",
+   "fpsField": 100,
+   "vField170": 1192,
+   "vField174": 2160,
+   "pxPerLineField140": 4257,
+   "cls": 2232834
+  },
+  "0x06FBC540": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 862,
+   "vField174": 1287,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBC7D0": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 862,
+   "vField174": 1500,
+   "pxPerLineField140": 4257,
+   "cls": 1118465
+  },
+  "0x06FBCA60": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 862,
+   "vField174": 3236,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBCCF0": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 862,
+   "vField174": 2700,
+   "pxPerLineField140": 4241,
+   "cls": 1118465
+  },
+  "0x06FBD1EC": {
+   "hdr": "0x1002",
+   "fpsField": 30,
+   "vField170": 1880,
+   "vField174": 2730,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBD5A0": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 1238,
+   "vField174": 1365,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBD830": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 1238,
+   "vField174": 1620,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FBDAC0": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1238,
+   "vField174": 3280,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBDEB0": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 1125,
+   "vField174": 1575,
+   "pxPerLineField140": 4241,
+   "cls": 4100
+  },
+  "0x06FBE140": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 1125,
+   "vField174": 2025,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FBE3D0": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1336,
+   "vField174": 3594,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBE660": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 668,
+   "vField174": 2250,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBEAB0": {
+   "hdr": "0x1002",
+   "fpsField": 30,
+   "vField170": 1336,
+   "vField174": 2574,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBED40": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 1336,
+   "vField174": 1537,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FBEFD0": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1336,
+   "vField174": 3236,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBF260": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1336,
+   "vField174": 3102,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBF6B8": {
+   "hdr": "0x1002",
+   "fpsField": 60,
+   "vField170": 1148,
+   "vField174": 1287,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBF948": {
+   "hdr": "0x1002",
+   "fpsField": 50,
+   "vField170": 1148,
+   "vField174": 1500,
+   "pxPerLineField140": 4257,
+   "cls": 4096
+  },
+  "0x06FBFBD8": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1148,
+   "vField174": 3236,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  },
+  "0x06FBFE68": {
+   "hdr": "0x1002",
+   "fpsField": 24,
+   "vField170": 1148,
+   "vField174": 3102,
+   "pxPerLineField140": 4241,
+   "cls": 4096
+  }
+ },
+ "identity": {
+  "equation": "rowFps * totalLines * divisor * N == clk*1000 (base domain) or clk*1001 (NTSC 1000/1001 domain), N in {4,8,16,32,64}",
+  "entriesWithRows": 55,
+  "exactBaseDomain": 18,
+  "exactNtsc1001Domain": 17,
+  "nearWithin0p02pct": 19,
+  "outliers": 1,
+  "toleranceView": {
+   "within1pct": 55,
+   "within0p1pct": 54
+  },
+  "echoFieldRule": "rec[+0x0C] vs 2*row[+0x174]",
+  "echoFieldStats": {
+   "holds": 26,
+   "of": 54,
+   "byRowHeaderType": {
+    "4098": [
+     12,
+     24
+    ],
+    "4097": [
+     16,
+     0
+    ],
+    "4105": [
+     0,
+     2
+    ]
+   }
+  },
+  "exceptions": [
+   {
+    "entry": "0x06FC04F0",
+    "class": 16,
+    "fps": 12500,
+    "relPct": 0.6993,
+    "note": "record programs 150*1430 while its row carries 150*1440 (rec[+0x0C] echo 1430 != row[+0x174] 1440)"
+   }
+  ],
+  "note": "reconciled orchestrator + sub-agent pass: the sub-agent is right that EXACT integer fits are rare (18 base + 17 NTSC); the \"55/55\" figure is a 1% tolerance view, and that 1% band is exactly the systematic 1001/1000 domain, so the tolerance wording was misleading. The echo=2x relation holds for 26/54 records (the sub-agent reported 27/28 over a narrower \"checkable\" set) \u2014 depends on row header type, unresolved."
+ },
+ "classIndex": {
+  "1": {
+   "entries": [
+    {
+     "fpsx100": 2997,
+     "rec": "0x06FB6668",
+     "row": null,
+     "clk": 1296000,
+     "div": 525,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 2500,
+     "rec": "0x06FB66A4",
+     "row": "0x06FB5BEC",
+     "clk": 1296000,
+     "div": 525,
+     "N": 32,
+     "rowFps": 30,
+     "total": 2574,
+     "v170": 2049
+    },
+    {
+     "fpsx100": 2398,
+     "rec": "0x06FB66E0",
+     "row": "0x06FB5E7C",
+     "clk": 1296000,
+     "div": 540,
+     "N": 32,
+     "rowFps": 25,
+     "total": 3000,
+     "v170": 2049
+    },
+    {
+     "fpsx100": 2400,
+     "rec": "0x06FB671C",
+     "row": "0x06FB610C",
+     "clk": 1296000,
+     "div": 631,
+     "N": 32,
+     "rowFps": 24,
+     "total": 2677,
+     "v170": 2049
+    }
+   ]
+  },
+  "2": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FB6758",
+     "row": "0x06FB639C",
+     "clk": 1296000,
+     "div": 540,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3125,
+     "v170": 2049
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FB7244",
+     "row": "0x06FB6804",
+     "clk": 1296000,
+     "div": 515,
+     "N": 32,
+     "rowFps": 60,
+     "total": 1312,
+     "v170": 1128
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FB7280",
+     "row": "0x06FB6A94",
+     "clk": 1296000,
+     "div": 540,
+     "N": 32,
+     "rowFps": 50,
+     "total": 1500,
+     "v170": 1128
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FB72BC",
+     "row": "0x06FB6D24",
+     "clk": 1296000,
+     "div": 522,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3236,
+     "v170": 1128
+    }
+   ]
+  },
+  "3": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FB72F8",
+     "row": "0x06FB6FB4",
+     "clk": 1296000,
+     "div": 532,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3172,
+     "v170": 1128
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FB7DE4",
+     "row": "0x06FB73A4",
+     "clk": 1296000,
+     "div": 429,
+     "N": 32,
+     "rowFps": 60,
+     "total": 1575,
+     "v170": 1132
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FB7E20",
+     "row": "0x06FB7634",
+     "clk": 1296000,
+     "div": 432,
+     "N": 32,
+     "rowFps": 50,
+     "total": 1875,
+     "v170": 1132
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FB7E5C",
+     "row": "0x06FB78C4",
+     "clk": 1296000,
+     "div": 470,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3594,
+     "v170": 1132
+    }
+   ]
+  },
+  "4": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FB7E98",
+     "row": "0x06FB7B54",
+     "clk": 1296000,
+     "div": 450,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3750,
+     "v170": 1132
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FB8464",
+     "row": "0x06FB7F44",
+     "clk": 324000,
+     "div": 675,
+     "N": 8,
+     "rowFps": 60,
+     "total": 1001,
+     "v170": 672
+    }
+   ]
+  },
+  "5": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FB84A0",
+     "row": "0x06FB81D4",
+     "clk": 324000,
+     "div": 625,
+     "N": 8,
+     "rowFps": 50,
+     "total": 1296,
+     "v170": 672
+    },
+    {
+     "fpsx100": 11988,
+     "rec": "0x06FBE9A4",
+     "row": "0x06FBE660",
+     "clk": 1296000,
+     "div": 375,
+     "N": 64,
+     "rowFps": 24,
+     "total": 2250,
+     "v170": 668
+    }
+   ]
+  },
+  "6": {
+   "entries": [
+    {
+     "fpsx100": 23977,
+     "rec": "0x06FB8A6C",
+     "row": "0x06FB854C",
+     "clk": 324000,
+     "div": 675,
+     "N": 8,
+     "rowFps": 60,
+     "total": 1001,
+     "v170": 672
+    },
+    {
+     "fpsx100": 11988,
+     "rec": "0x06FBA0F8",
+     "row": null,
+     "clk": 648000,
+     "div": 391,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FBA134",
+     "row": "0x06FB9BD8",
+     "clk": 648000,
+     "div": 410,
+     "N": 8,
+     "rowFps": 120,
+     "total": 1648,
+     "v170": 678
+    }
+   ]
+  },
+  "7": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FBA170",
+     "row": "0x06FB9E68",
+     "clk": 324000,
+     "div": 585,
+     "N": 4,
+     "rowFps": 60,
+     "total": 2310,
+     "v170": 1344
+    }
+   ]
+  },
+  "8": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FBA4AC",
+     "row": "0x06FBA21C",
+     "clk": 648000,
+     "div": 525,
+     "N": 16,
+     "rowFps": 60,
+     "total": 1287,
+     "v170": 1008
+    },
+    {
+     "fpsx100": 11988,
+     "rec": "0x06FBAA78",
+     "row": null,
+     "clk": 648000,
+     "div": 429,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 11909,
+     "rec": "0x06FBAAB4",
+     "row": "0x06FBA558",
+     "clk": 1296000,
+     "div": 397,
+     "N": 32,
+     "rowFps": 120,
+     "total": 851,
+     "v170": 850
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FBAAF0",
+     "row": "0x06FBA7E8",
+     "clk": 1296000,
+     "div": 372,
+     "N": 32,
+     "rowFps": 120,
+     "total": 908,
+     "v170": 850
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FBAB2C",
+     "row": null,
+     "clk": 648000,
+     "div": 450,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FBAB68",
+     "row": null,
+     "clk": 648000,
+     "div": 470,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    }
+   ]
+  },
+  "9": {
+   "entries": [
+    {
+     "fpsx100": 47952,
+     "rec": "0x06FBABA4",
+     "row": null,
+     "clk": 648000,
+     "div": 450,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    }
+   ]
+  },
+  "10": {
+   "entries": [
+    {
+     "fpsx100": 2997,
+     "rec": "0x06FBD140",
+     "row": null,
+     "clk": 648000,
+     "div": 377,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FBD47C",
+     "row": "0x06FBD1EC",
+     "clk": 1296000,
+     "div": 495,
+     "N": 32,
+     "rowFps": 30,
+     "total": 2730,
+     "v170": 1880
+    },
+    {
+     "fpsx100": 3467,
+     "rec": "0x06FBD4B8",
+     "row": null,
+     "clk": 1296000,
+     "div": 525,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    }
+   ]
+  },
+  "11": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FBD4F4",
+     "row": null,
+     "clk": 1296000,
+     "div": 525,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FBDD50",
+     "row": "0x06FBD5A0",
+     "clk": 1296000,
+     "div": 495,
+     "N": 32,
+     "rowFps": 60,
+     "total": 1365,
+     "v170": 1238
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FBDD8C",
+     "row": "0x06FBD830",
+     "clk": 1296000,
+     "div": 500,
+     "N": 32,
+     "rowFps": 50,
+     "total": 1620,
+     "v170": 1238
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FBDDC8",
+     "row": "0x06FBDAC0",
+     "clk": 1296000,
+     "div": 515,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3280,
+     "v170": 1238
+    }
+   ]
+  },
+  "12": {
+   "entries": [
+    {
+     "fpsx100": 2997,
+     "rec": "0x06FBDE04",
+     "row": null,
+     "clk": 1296000,
+     "div": 494,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FBF4F0",
+     "row": "0x06FBEAB0",
+     "clk": 1296000,
+     "div": 525,
+     "N": 32,
+     "rowFps": 30,
+     "total": 2574,
+     "v170": 1336
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FBF52C",
+     "row": "0x06FBED40",
+     "clk": 1296000,
+     "div": 527,
+     "N": 32,
+     "rowFps": 50,
+     "total": 1537,
+     "v170": 1336
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FBF568",
+     "row": "0x06FBEFD0",
+     "clk": 1296000,
+     "div": 522,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3236,
+     "v170": 1336
+    }
+   ]
+  },
+  "13": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FBF5A4",
+     "row": "0x06FBF260",
+     "clk": 1296000,
+     "div": 544,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3102,
+     "v170": 1336
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FC00F8",
+     "row": "0x06FBF6B8",
+     "clk": 1296000,
+     "div": 525,
+     "N": 32,
+     "rowFps": 60,
+     "total": 1287,
+     "v170": 1148
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FC0134",
+     "row": "0x06FBF948",
+     "clk": 1296000,
+     "div": 540,
+     "N": 32,
+     "rowFps": 50,
+     "total": 1500,
+     "v170": 1148
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FC0170",
+     "row": "0x06FBFBD8",
+     "clk": 1296000,
+     "div": 522,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3236,
+     "v170": 1148
+    }
+   ]
+  },
+  "14": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FC01AC",
+     "row": "0x06FBFE68",
+     "clk": 1296000,
+     "div": 544,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3102,
+     "v170": 1148
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FBE8F0",
+     "row": "0x06FBDEB0",
+     "clk": 1296000,
+     "div": 429,
+     "N": 32,
+     "rowFps": 60,
+     "total": 1575,
+     "v170": 1125
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FBE92C",
+     "row": "0x06FBE140",
+     "clk": 1296000,
+     "div": 400,
+     "N": 32,
+     "rowFps": 50,
+     "total": 2025,
+     "v170": 1125
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FBE968",
+     "row": "0x06FBE3D0",
+     "clk": 1296000,
+     "div": 470,
+     "N": 32,
+     "rowFps": 24,
+     "total": 3594,
+     "v170": 1336
+    }
+   ]
+  },
+  "15": {
+   "entries": [
+    {
+     "fpsx100": 17982,
+     "rec": "0x06FB9B2C",
+     "row": "0x06FB989C",
+     "clk": 648000,
+     "div": 397,
+     "N": 8,
+     "rowFps": 120,
+     "total": 1702,
+     "v170": 1140
+    },
+    {
+     "fpsx100": 15000,
+     "rec": "0x06FB9074",
+     "row": "0x06FB8B54",
+     "clk": 648000,
+     "div": 385,
+     "N": 8,
+     "rowFps": 180,
+     "total": 1170,
+     "v170": 936
+    }
+   ]
+  },
+  "16": {
+   "entries": [
+    {
+     "fpsx100": 11988,
+     "rec": "0x06FB90B0",
+     "row": "0x06FB8DE4",
+     "clk": 648000,
+     "div": 375,
+     "N": 8,
+     "rowFps": 150,
+     "total": 1440,
+     "v170": 936
+    },
+    {
+     "fpsx100": 10000,
+     "rec": "0x06FB96AC",
+     "row": null,
+     "clk": 648000,
+     "div": 413,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 14985,
+     "rec": "0x06FB96E8",
+     "row": null,
+     "clk": 648000,
+     "div": 375,
+     "N": 0,
+     "rowFps": 0,
+     "total": 0,
+     "v170": 0
+    },
+    {
+     "fpsx100": 12500,
+     "rec": "0x06FB9724",
+     "row": "0x06FB918C",
+     "clk": 648000,
+     "div": 378,
+     "N": 8,
+     "rowFps": 150,
+     "total": 1440,
+     "v170": 1140
+    }
+   ]
+  },
+  "17": {
+   "entries": [
+    {
+     "fpsx100": 11988,
+     "rec": "0x06FB8AA8",
+     "row": "0x06FB87DC",
+     "clk": 648000,
+     "div": 412,
+     "N": 8,
+     "rowFps": 120,
+     "total": 1640,
+     "v170": 1344
+    }
+   ]
+  },
+  "18": {
+   "entries": [
+    {
+     "fpsx100": 5994,
+     "rec": "0x06FB9760",
+     "row": "0x06FB941C",
+     "clk": 648000,
+     "div": 375,
+     "N": 8,
+     "rowFps": 125,
+     "total": 1728,
+     "v170": 1140
+    },
+    {
+     "fpsx100": 5000,
+     "rec": "0x06FBCF80",
+     "row": "0x06FBC540",
+     "clk": 648000,
+     "div": 525,
+     "N": 16,
+     "rowFps": 60,
+     "total": 1287,
+     "v170": 862
+    },
+    {
+     "fpsx100": 4795,
+     "rec": "0x06FBCFBC",
+     "row": "0x06FBC7D0",
+     "clk": 648000,
+     "div": 540,
+     "N": 16,
+     "rowFps": 50,
+     "total": 1500,
+     "v170": 862
+    },
+    {
+     "fpsx100": 4800,
+     "rec": "0x06FBCFF8",
+     "row": "0x06FBCA60",
+     "clk": 648000,
+     "div": 522,
+     "N": 16,
+     "rowFps": 24,
+     "total": 3236,
+     "v170": 862
+    },
+    {
+     "fpsx100": 3200,
+     "rec": "0x06FB8464",
+     "row": "0x06FB7F44",
+     "clk": 324000,
+     "div": 675,
+     "N": 8,
+     "rowFps": 60,
+     "total": 1001,
+     "v170": 672
+    }
+   ]
+  },
+  "19": {
+   "entries": [
+    {
+     "fpsx100": 17982,
+     "rec": "0x06FBD034",
+     "row": "0x06FBCCF0",
+     "clk": 648000,
+     "div": 625,
+     "N": 16,
+     "rowFps": 24,
+     "total": 2700,
+     "v170": 862
+    },
+    {
+     "fpsx100": 15000,
+     "rec": "0x06FBB170",
+     "row": "0x06FBAC50",
+     "clk": 1296000,
+     "div": 385,
+     "N": 16,
+     "rowFps": 180,
+     "total": 1170,
+     "v170": 936
+    }
+   ]
+  },
+  "20": {
+   "entries": [
+    {
+     "fpsx100": 14985,
+     "rec": "0x06FBB1AC",
+     "row": "0x06FBAEE0",
+     "clk": 1296000,
+     "div": 375,
+     "N": 16,
+     "rowFps": 150,
+     "total": 1440,
+     "v170": 936
+    },
+    {
+     "fpsx100": 12500,
+     "rec": "0x06FBB7A8",
+     "row": "0x06FBB288",
+     "clk": 1296000,
+     "div": 378,
+     "N": 16,
+     "rowFps": 150,
+     "total": 1430,
+     "v170": 1096
+    }
+   ]
+  },
+  "21": {
+   "entries": [
+    {
+     "fpsx100": 14985,
+     "rec": "0x06FBB7E4",
+     "row": "0x06FBB518",
+     "clk": 1296000,
+     "div": 375,
+     "N": 16,
+     "rowFps": 125,
+     "total": 1728,
+     "v170": 1096
+    },
+    {
+     "fpsx100": 12500,
+     "rec": "0x06FBBE40",
+     "row": "0x06FBB920",
+     "clk": 1296000,
+     "div": 378,
+     "N": 16,
+     "rowFps": 150,
+     "total": 1430,
+     "v170": 1136
+    }
+   ]
+  },
+  "22": {
+   "entries": [
+    {
+     "fpsx100": 11988,
+     "rec": "0x06FBBE7C",
+     "row": "0x06FBBBB0",
+     "clk": 1296000,
+     "div": 375,
+     "N": 16,
+     "rowFps": 125,
+     "total": 1728,
+     "v170": 1136
+    },
+    {
+     "fpsx100": 10000,
+     "rec": "0x06FBC458",
+     "row": "0x06FBBF38",
+     "clk": 1296000,
+     "div": 409,
+     "N": 16,
+     "rowFps": 120,
+     "total": 1652,
+     "v170": 1192
+    }
+   ]
+  },
+  "23": {
+   "entries": [
+    {
+     "fpsx100": 0,
+     "rec": "0x06FBC494",
+     "row": "0x06FBC1C8",
+     "clk": 1296000,
+     "div": 375,
+     "N": 16,
+     "rowFps": 100,
+     "total": 2160,
+     "v170": 1192
+    }
+   ]
+  }
+ },
+ "timingRegionUncached": [
+  {
+   "lo": "0x86FC0280",
+   "hi": "0x86FC05A4",
+   "what": "mode table"
+  },
+  {
+   "lo": "0x86FB6668",
+   "hi": "0x86FC01E8",
+   "what": "records"
+  },
+  {
+   "lo": "0x86FB5BEC",
+   "hi": "0x86FC00F8",
+   "what": "rows"
+  }
+ ]
+}

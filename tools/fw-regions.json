@@ -1,0 +1,1583 @@
+{
+ "source": {
+  "html": "repos/s5-unlocker/docs/index.html",
+  "gitCommit": "557ff0ef15bf8dde14039261a15c3bce1fecff51"
+ },
+ "families": {
+  "menuUI": {
+   "count": 5,
+   "ranges": [
+    {
+     "lo": "0x866931B8",
+     "hi": "0x866931B8"
+    },
+    {
+     "lo": "0x866931D4",
+     "hi": "0x866931D4"
+    },
+    {
+     "lo": "0x86FB0778",
+     "hi": "0x86FB077C"
+    },
+    {
+     "lo": "0x870DD200",
+     "hi": "0x870DD200"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x866931B8",
+     "note": "NTSC Rec-Quality menu-list pointer redirect -> 0x870DD200 (dynamic UI list; stock 0x08A68B6C)"
+    },
+    {
+     "addr": "0x86FB0778",
+     "note": "DIR1 mode-directory pointer redirect 0x06FAFCBC->0x070DE13C + count word 39->41 @0x86FB077C (S35/3K-OG qid records; see ambiguous)"
+    },
+    {
+     "addr": "0x870DD200",
+     "note": "copy-blob destination (bulk COPY, not a table entry): UI/WL/ALLI/DIR1 lists + runtime hook code"
+    }
+   ]
+  },
+  "whitelist": {
+   "count": 2,
+   "ranges": [
+    {
+     "lo": "0x86462C34",
+     "hi": "0x86462C40"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x86462C34",
+     "note": "NTSC whitelist pointer redirect -> 0x870DD440 (NTSC_WL_V23 admission list; stock 0x06F15E30)"
+    },
+    {
+     "addr": "0x86462C40",
+     "note": "PAL whitelist pointer redirect -> 0x870DD4BC (PAL_WL / PAL_WL_PAL25; stock 0x06F15E9A)"
+    }
+   ]
+  },
+  "descTile": {
+   "count": 195,
+   "ranges": [
+    {
+     "lo": "0x86A07DD8",
+     "hi": "0x86A07DD8"
+    },
+    {
+     "lo": "0x86A07E08",
+     "hi": "0x86A07E14"
+    },
+    {
+     "lo": "0x86A08840",
+     "hi": "0x86A08844"
+    },
+    {
+     "lo": "0x86A08874",
+     "hi": "0x86A08880"
+    },
+    {
+     "lo": "0x86A088B4",
+     "hi": "0x86A088B8"
+    },
+    {
+     "lo": "0x86A088E8",
+     "hi": "0x86A088F4"
+    },
+    {
+     "lo": "0x86A08A84",
+     "hi": "0x86A08A8C"
+    },
+    {
+     "lo": "0x86A08AB8",
+     "hi": "0x86A08AC4"
+    },
+    {
+     "lo": "0x86A08AF8",
+     "hi": "0x86A08AFC"
+    },
+    {
+     "lo": "0x86A08B2C",
+     "hi": "0x86A08B38"
+    },
+    {
+     "lo": "0x86A08CC8",
+     "hi": "0x86A08CCC"
+    },
+    {
+     "lo": "0x86A08CFC",
+     "hi": "0x86A08D08"
+    },
+    {
+     "lo": "0x86A08D3C",
+     "hi": "0x86A08D40"
+    },
+    {
+     "lo": "0x86A08D70",
+     "hi": "0x86A08D7C"
+    },
+    {
+     "lo": "0x86A08DB0",
+     "hi": "0x86A08DB4"
+    },
+    {
+     "lo": "0x86A08DE4",
+     "hi": "0x86A08DF0"
+    },
+    {
+     "lo": "0x86A08FF8",
+     "hi": "0x86A08FF8"
+    },
+    {
+     "lo": "0x86A09028",
+     "hi": "0x86A09034"
+    },
+    {
+     "lo": "0x86A09150",
+     "hi": "0x86A09158"
+    },
+    {
+     "lo": "0x86A0917C",
+     "hi": "0x86A09190"
+    },
+    {
+     "lo": "0x86A0E218",
+     "hi": "0x86A0E21C"
+    },
+    {
+     "lo": "0x86A0E2B0",
+     "hi": "0x86A0E2B8"
+    },
+    {
+     "lo": "0x86A0E2D8",
+     "hi": "0x86A0E2E0"
+    },
+    {
+     "lo": "0x86A0E338",
+     "hi": "0x86A0E340"
+    },
+    {
+     "lo": "0x86A10454",
+     "hi": "0x86A10454"
+    },
+    {
+     "lo": "0x86A10498",
+     "hi": "0x86A1049C"
+    },
+    {
+     "lo": "0x86A1052C",
+     "hi": "0x86A10538"
+    },
+    {
+     "lo": "0x86A1054C",
+     "hi": "0x86A10560"
+    },
+    {
+     "lo": "0x86A105B4",
+     "hi": "0x86A105C0"
+    },
+    {
+     "lo": "0x86A105D4",
+     "hi": "0x86A105D4"
+    },
+    {
+     "lo": "0x86A10618",
+     "hi": "0x86A1061C"
+    },
+    {
+     "lo": "0x86A106AC",
+     "hi": "0x86A106B8"
+    },
+    {
+     "lo": "0x86A106CC",
+     "hi": "0x86A106E0"
+    },
+    {
+     "lo": "0x86A10734",
+     "hi": "0x86A10740"
+    },
+    {
+     "lo": "0x86A10BD4",
+     "hi": "0x86A10BD4"
+    },
+    {
+     "lo": "0x86A10C18",
+     "hi": "0x86A10C1C"
+    },
+    {
+     "lo": "0x86A10CAC",
+     "hi": "0x86A10CB8"
+    },
+    {
+     "lo": "0x86A10CCC",
+     "hi": "0x86A10CE0"
+    },
+    {
+     "lo": "0x86A10D34",
+     "hi": "0x86A10D40"
+    },
+    {
+     "lo": "0x86A10D54",
+     "hi": "0x86A10D54"
+    },
+    {
+     "lo": "0x86A10D98",
+     "hi": "0x86A10D9C"
+    },
+    {
+     "lo": "0x86A10E2C",
+     "hi": "0x86A10E38"
+    },
+    {
+     "lo": "0x86A10E4C",
+     "hi": "0x86A10E60"
+    },
+    {
+     "lo": "0x86A10EB4",
+     "hi": "0x86A10EC0"
+    },
+    {
+     "lo": "0x86A11354",
+     "hi": "0x86A11354"
+    },
+    {
+     "lo": "0x86A11398",
+     "hi": "0x86A1139C"
+    },
+    {
+     "lo": "0x86A1142C",
+     "hi": "0x86A11438"
+    },
+    {
+     "lo": "0x86A1144C",
+     "hi": "0x86A11460"
+    },
+    {
+     "lo": "0x86A114B4",
+     "hi": "0x86A114C0"
+    },
+    {
+     "lo": "0x86A114D4",
+     "hi": "0x86A114D4"
+    },
+    {
+     "lo": "0x86A11518",
+     "hi": "0x86A1151C"
+    },
+    {
+     "lo": "0x86A115AC",
+     "hi": "0x86A115B8"
+    },
+    {
+     "lo": "0x86A115CC",
+     "hi": "0x86A115E0"
+    },
+    {
+     "lo": "0x86A11634",
+     "hi": "0x86A11640"
+    },
+    {
+     "lo": "0x86A11654",
+     "hi": "0x86A11654"
+    },
+    {
+     "lo": "0x86A11698",
+     "hi": "0x86A1169C"
+    },
+    {
+     "lo": "0x86A1172C",
+     "hi": "0x86A11738"
+    },
+    {
+     "lo": "0x86A1174C",
+     "hi": "0x86A11760"
+    },
+    {
+     "lo": "0x86A117B4",
+     "hi": "0x86A117C0"
+    },
+    {
+     "lo": "0x86A11E18",
+     "hi": "0x86A11E1C"
+    },
+    {
+     "lo": "0x86A11EB0",
+     "hi": "0x86A11EB8"
+    },
+    {
+     "lo": "0x86A11ED8",
+     "hi": "0x86A11EE0"
+    },
+    {
+     "lo": "0x86A11F38",
+     "hi": "0x86A11F40"
+    },
+    {
+     "lo": "0x86A12254",
+     "hi": "0x86A12254"
+    },
+    {
+     "lo": "0x86A12298",
+     "hi": "0x86A1229C"
+    },
+    {
+     "lo": "0x86A1232C",
+     "hi": "0x86A12338"
+    },
+    {
+     "lo": "0x86A1234C",
+     "hi": "0x86A12360"
+    },
+    {
+     "lo": "0x86A123B4",
+     "hi": "0x86A123C0"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x86A09150",
+     "note": "DESC_OG48_BASE+0x20 frame width 3840->2880 (u32; dump reads 0xF00)"
+    },
+    {
+     "addr": "0x86A12254",
+     "note": "OG48 TILE base packed word 0x003C0002->0x00300002 (dump reads 0x3C0002)"
+    },
+    {
+     "addr": "0x86A08A84",
+     "note": "DESC24_BASE+0x20 frame width 5952 - 6K OG raster source (dump reads 0x1740)"
+    }
+   ]
+  },
+  "codecBitrate": {
+   "count": 51,
+   "ranges": [
+    {
+     "lo": "0x8649DACA",
+     "hi": "0x8649DACA"
+    },
+    {
+     "lo": "0x8649DB08",
+     "hi": "0x8649DB08"
+    },
+    {
+     "lo": "0x8649DB30",
+     "hi": "0x8649DB30"
+    },
+    {
+     "lo": "0x8649DB6C",
+     "hi": "0x8649DB6C"
+    },
+    {
+     "lo": "0x867E7008",
+     "hi": "0x867E7010"
+    },
+    {
+     "lo": "0x867E7030",
+     "hi": "0x867E7048"
+    },
+    {
+     "lo": "0x867E705C",
+     "hi": "0x867E705C"
+    },
+    {
+     "lo": "0x867E7074",
+     "hi": "0x867E7080"
+    },
+    {
+     "lo": "0x867E70A4",
+     "hi": "0x867E70C0"
+    },
+    {
+     "lo": "0x867E70F8",
+     "hi": "0x867E70F8"
+    },
+    {
+     "lo": "0x867E7110",
+     "hi": "0x867E711C"
+    },
+    {
+     "lo": "0x868251F6",
+     "hi": "0x868251F6"
+    },
+    {
+     "lo": "0x86A08838",
+     "hi": "0x86A0883C"
+    },
+    {
+     "lo": "0x86A08868",
+     "hi": "0x86A08868"
+    },
+    {
+     "lo": "0x86A088AC",
+     "hi": "0x86A088B0"
+    },
+    {
+     "lo": "0x86A088DC",
+     "hi": "0x86A088DC"
+    },
+    {
+     "lo": "0x86A08A7C",
+     "hi": "0x86A08A80"
+    },
+    {
+     "lo": "0x86A08AAC",
+     "hi": "0x86A08AAC"
+    },
+    {
+     "lo": "0x86A08AF0",
+     "hi": "0x86A08AF4"
+    },
+    {
+     "lo": "0x86A08B20",
+     "hi": "0x86A08B20"
+    },
+    {
+     "lo": "0x86A08D34",
+     "hi": "0x86A08D38"
+    },
+    {
+     "lo": "0x86A08D64",
+     "hi": "0x86A08D64"
+    },
+    {
+     "lo": "0x86A08DA8",
+     "hi": "0x86A08DAC"
+    },
+    {
+     "lo": "0x86A08DD8",
+     "hi": "0x86A08DD8"
+    },
+    {
+     "lo": "0x86A08FEC",
+     "hi": "0x86A08FF0"
+    },
+    {
+     "lo": "0x86A0901C",
+     "hi": "0x86A0901C"
+    },
+    {
+     "lo": "0x86A090D4",
+     "hi": "0x86A090D8"
+    },
+    {
+     "lo": "0x86A09104",
+     "hi": "0x86A09104"
+    },
+    {
+     "lo": "0x86A09148",
+     "hi": "0x86A0914C"
+    },
+    {
+     "lo": "0x86A09178",
+     "hi": "0x86A09178"
+    },
+    {
+     "lo": "0x86E3D6DC",
+     "hi": "0x86E3D6DC"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x867E7044",
+     "note": "OG48 fmt class word 0x3FA->0x3FC (0x867E70xx fmt table; same pattern as all ALL-I slots)"
+    },
+    {
+     "addr": "0x86A08A7C",
+     "note": "bitrate triplet DESC24+0x18 target 200M->150M (appendBitrate writes +0x18/+0x1C/+0x48)"
+    },
+    {
+     "addr": "0x8649DB08",
+     "note": "S35 route mux word 0x0C12->0x0C62 (qid->encoder pipeline; see ambiguous: kb/01 called it fps-admit)"
+    }
+   ]
+  },
+  "fpsRate": {
+   "count": 25,
+   "ranges": [
+    {
+     "lo": "0x8649DA0C",
+     "hi": "0x8649DA0C"
+    },
+    {
+     "lo": "0x8649DAC6",
+     "hi": "0x8649DAC6"
+    },
+    {
+     "lo": "0x8649DB2C",
+     "hi": "0x8649DB2C"
+    },
+    {
+     "lo": "0x8649DBDA",
+     "hi": "0x8649DBDA"
+    },
+    {
+     "lo": "0x8649E406",
+     "hi": "0x8649E406"
+    },
+    {
+     "lo": "0x866B7898",
+     "hi": "0x866B78A0"
+    },
+    {
+     "lo": "0x86825ABE",
+     "hi": "0x86825ABE"
+    },
+    {
+     "lo": "0x86825AD0",
+     "hi": "0x86825AD0"
+    },
+    {
+     "lo": "0x86FC02A4",
+     "hi": "0x86FC02A4"
+    },
+    {
+     "lo": "0x86FC0360",
+     "hi": "0x86FC0360"
+    },
+    {
+     "lo": "0x86FC03F0",
+     "hi": "0x86FC03FC"
+    },
+    {
+     "lo": "0x86FC0488",
+     "hi": "0x86FC0488"
+    },
+    {
+     "lo": "0x87451C64",
+     "hi": "0x87451C64"
+    },
+    {
+     "lo": "0x8745264C",
+     "hi": "0x8745264C"
+    },
+    {
+     "lo": "0x87452BFC",
+     "hi": "0x87452BFC"
+    },
+    {
+     "lo": "0x874538E4",
+     "hi": "0x874538E4"
+    },
+    {
+     "lo": "0x87453FD4",
+     "hi": "0x87453FD4"
+    },
+    {
+     "lo": "0x87454B5C",
+     "hi": "0x87454B5C"
+    },
+    {
+     "lo": "0x8746F3C4",
+     "hi": "0x8746F3C4"
+    },
+    {
+     "lo": "0x878945EE",
+     "hi": "0x878945EE"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x86FC0360",
+     "note": "OG fps word (PAL 5994->5000; the NTSC OG48_U16 table is DEAD in the shipped build - never pushed)"
+    },
+    {
+     "addr": "0x866B7898",
+     "note": "NTSC fps-admit word 0xB138->0x21BB (v2.3 delta; admits the 0x8B/0x8C/0x9D qid family)"
+    },
+    {
+     "addr": "0x86FC0488",
+     "note": "OG48 halving word 14->7 (kb/10: 2x line-skip candidate for binned readout; see ambiguous)"
+    }
+   ]
+  },
+  "timingTG": {
+   "count": 16,
+   "ranges": [
+    {
+     "lo": "0x86FB0A56",
+     "hi": "0x86FB0A56"
+    },
+    {
+     "lo": "0x86FB0A96",
+     "hi": "0x86FB0A96"
+    },
+    {
+     "lo": "0x86FBA36C",
+     "hi": "0x86FBA36C"
+    },
+    {
+     "lo": "0x86FBA390",
+     "hi": "0x86FBA390"
+    },
+    {
+     "lo": "0x86FBA4B4",
+     "hi": "0x86FBA4B8"
+    },
+    {
+     "lo": "0x86FBDD94",
+     "hi": "0x86FBDD98"
+    },
+    {
+     "lo": "0x86FBDDAC",
+     "hi": "0x86FBDDAC"
+    },
+    {
+     "lo": "0x86FBDDD0",
+     "hi": "0x86FBDDD4"
+    },
+    {
+     "lo": "0x86FBDDE8",
+     "hi": "0x86FBDDE8"
+    },
+    {
+     "lo": "0x86FBDE0C",
+     "hi": "0x86FBDE10"
+    },
+    {
+     "lo": "0x86FBDE24",
+     "hi": "0x86FBDE24"
+    },
+    {
+     "lo": "0x86FC0490",
+     "hi": "0x86FC0490"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x86FBDDAC",
+     "note": "CS TG-block pointer redirect 0x06FBD830->0x06FBD5A0 (dump reads 0x6FBD830)"
+    },
+    {
+     "addr": "0x86FBDE0C",
+     "note": "CS4K-48-exact TG word 0x01EA01EE->0x01EA01F4 (dump reads 0x1EA01EE)"
+    },
+    {
+     "addr": "0x86FBDE10",
+     "note": "CS4K-48-exact TG word 3416->3375 (0xD58->0xD2F; dump reads 3416)"
+    }
+   ]
+  },
+  "labelString": {
+   "count": 135,
+   "ranges": [
+    {
+     "lo": "0x874DBE16",
+     "hi": "0x874DBE26"
+    },
+    {
+     "lo": "0x874DBE96",
+     "hi": "0x874DBEBC"
+    },
+    {
+     "lo": "0x874DBF1C",
+     "hi": "0x874DBF46"
+    },
+    {
+     "lo": "0x874DBFFA",
+     "hi": "0x874DC052"
+    },
+    {
+     "lo": "0x874DC0C4",
+     "hi": "0x874DC0DC"
+    },
+    {
+     "lo": "0x874DC16C",
+     "hi": "0x874DC184"
+    },
+    {
+     "lo": "0x874DC1F0",
+     "hi": "0x874DC21A"
+    },
+    {
+     "lo": "0x874DC4C6",
+     "hi": "0x874DC4F0"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x874DBE96",
+     "note": "T4 6k label \"5952x3968(3:2),23.98p\" - read back as UTF-16LE from the dump"
+    },
+    {
+     "addr": "0x874DC4C6",
+     "note": "T4 og48 label base, stock \"3840x2160(16:9),47.95p\" -> \"2880x1920(3:2),48.00p\""
+    },
+    {
+     "addr": "0x874DBFFA",
+     "note": "T4 og60 label base, stock \"4096x2160(17:9),59.94p\" -> \"2880x1920(3:2),59.94p\""
+    }
+   ]
+  },
+  "icon": {
+   "count": 0,
+   "ranges": [],
+   "examples": []
+  },
+  "other": {
+   "count": 96,
+   "ranges": [
+    {
+     "lo": "0x08AA5500",
+     "hi": "0x08AA5504"
+    },
+    {
+     "lo": "0x08AA65A4",
+     "hi": "0x08AA65A4"
+    },
+    {
+     "lo": "0x8649E096",
+     "hi": "0x8649E098"
+    },
+    {
+     "lo": "0x8649F870",
+     "hi": "0x8649F872"
+    },
+    {
+     "lo": "0x86514FBC",
+     "hi": "0x86514FBC"
+    },
+    {
+     "lo": "0x86524AA8",
+     "hi": "0x86524AAC"
+    },
+    {
+     "lo": "0x865256B4",
+     "hi": "0x865256B8"
+    },
+    {
+     "lo": "0x8652DA84",
+     "hi": "0x8652DA84"
+    },
+    {
+     "lo": "0x8653D232",
+     "hi": "0x8653D242"
+    },
+    {
+     "lo": "0x8653D2AE",
+     "hi": "0x8653D2B0"
+    },
+    {
+     "lo": "0x8653D5E8",
+     "hi": "0x8653D5EA"
+    },
+    {
+     "lo": "0x8653D644",
+     "hi": "0x8653D646"
+    },
+    {
+     "lo": "0x8653D6D0",
+     "hi": "0x8653D6D2"
+    },
+    {
+     "lo": "0x8653D95E",
+     "hi": "0x8653D960"
+    },
+    {
+     "lo": "0x8653DB7C",
+     "hi": "0x8653DB7E"
+    },
+    {
+     "lo": "0x8656E026",
+     "hi": "0x8656E02E"
+    },
+    {
+     "lo": "0x8656E05E",
+     "hi": "0x8656E060"
+    },
+    {
+     "lo": "0x8656E0E4",
+     "hi": "0x8656E0F8"
+    },
+    {
+     "lo": "0x8664425C",
+     "hi": "0x8664425C"
+    },
+    {
+     "lo": "0x866ACC9C",
+     "hi": "0x866ACC9C"
+    },
+    {
+     "lo": "0x866BF65E",
+     "hi": "0x866BF65E"
+    },
+    {
+     "lo": "0x866DF866",
+     "hi": "0x866DF868"
+    },
+    {
+     "lo": "0x866DF88A",
+     "hi": "0x866DF898"
+    },
+    {
+     "lo": "0x866DF8E6",
+     "hi": "0x866DF8E8"
+    },
+    {
+     "lo": "0x866DF93E",
+     "hi": "0x866DF940"
+    },
+    {
+     "lo": "0x86709AA8",
+     "hi": "0x86709AAA"
+    },
+    {
+     "lo": "0x86794EB0",
+     "hi": "0x86794EB6"
+    },
+    {
+     "lo": "0x86794F0E",
+     "hi": "0x86794F20"
+    },
+    {
+     "lo": "0x86794F36",
+     "hi": "0x86794F38"
+    },
+    {
+     "lo": "0x8679FA9A",
+     "hi": "0x8679FA9C"
+    },
+    {
+     "lo": "0x867C936A",
+     "hi": "0x867C936E"
+    },
+    {
+     "lo": "0x867CD284",
+     "hi": "0x867CD284"
+    },
+    {
+     "lo": "0x868261B6",
+     "hi": "0x868261B6"
+    },
+    {
+     "lo": "0x86E3DA50",
+     "hi": "0x86E3DA54"
+    },
+    {
+     "lo": "0x86E3DF00",
+     "hi": "0x86E3DF00"
+    },
+    {
+     "lo": "0x870C5EB8",
+     "hi": "0x870C5EBC"
+    },
+    {
+     "lo": "0x870C6F5C",
+     "hi": "0x870C6F5C"
+    },
+    {
+     "lo": "0x877C1820",
+     "hi": "0x877C1822"
+    },
+    {
+     "lo": "0x877C1E9E",
+     "hi": "0x877C1EA0"
+    },
+    {
+     "lo": "0x877C20BE",
+     "hi": "0x877C20C6"
+    },
+    {
+     "lo": "0x877C20E4",
+     "hi": "0x877C20E6"
+    },
+    {
+     "lo": "0x88AA5500",
+     "hi": "0x88AA5504"
+    },
+    {
+     "lo": "0x88AA65A4",
+     "hi": "0x88AA65A4"
+    }
+   ],
+   "examples": [
+    {
+     "addr": "0x8649F870",
+     "note": "menu-opens hook installer (BL into the loader ARM blob; paired halfword at +2)"
+    },
+    {
+     "addr": "0x877C20BE",
+     "note": "VCL w/h MOVW immediate rewrite for non-6K OG rasters (SIG_CHECK vcl_w_hw0)"
+    },
+    {
+     "addr": "0x8653D644",
+     "note": "hook_ff3k_crop site: QID-gated 6000x4000 full-sensor crop for qid 0x9D"
+    }
+   ]
+  }
+ },
+ "familyOf": {
+  "0x08AA5500": "other",
+  "0x08AA5504": "other",
+  "0x08AA65A4": "other",
+  "0x86462C34": "whitelist",
+  "0x86462C40": "whitelist",
+  "0x8649DA0C": "fpsRate",
+  "0x8649DAC6": "fpsRate",
+  "0x8649DACA": "codecBitrate",
+  "0x8649DB08": "codecBitrate",
+  "0x8649DB2C": "fpsRate",
+  "0x8649DB30": "codecBitrate",
+  "0x8649DB6C": "codecBitrate",
+  "0x8649DBDA": "fpsRate",
+  "0x8649E096": "other",
+  "0x8649E098": "other",
+  "0x8649E406": "fpsRate",
+  "0x8649F870": "other",
+  "0x8649F872": "other",
+  "0x86514FBC": "other",
+  "0x86524AA8": "other",
+  "0x86524AAA": "other",
+  "0x86524AAC": "other",
+  "0x865256B4": "other",
+  "0x865256B6": "other",
+  "0x865256B8": "other",
+  "0x8652DA84": "other",
+  "0x8653D232": "other",
+  "0x8653D234": "other",
+  "0x8653D240": "other",
+  "0x8653D242": "other",
+  "0x8653D2AE": "other",
+  "0x8653D2B0": "other",
+  "0x8653D5E8": "other",
+  "0x8653D5EA": "other",
+  "0x8653D644": "other",
+  "0x8653D646": "other",
+  "0x8653D6D0": "other",
+  "0x8653D6D2": "other",
+  "0x8653D95E": "other",
+  "0x8653D960": "other",
+  "0x8653DB7C": "other",
+  "0x8653DB7E": "other",
+  "0x8656E026": "other",
+  "0x8656E028": "other",
+  "0x8656E02C": "other",
+  "0x8656E02E": "other",
+  "0x8656E05E": "other",
+  "0x8656E060": "other",
+  "0x8656E0E4": "other",
+  "0x8656E0E6": "other",
+  "0x8656E0F0": "other",
+  "0x8656E0F2": "other",
+  "0x8656E0F6": "other",
+  "0x8656E0F8": "other",
+  "0x8664425C": "other",
+  "0x866931B8": "menuUI",
+  "0x866931D4": "menuUI",
+  "0x866ACC9C": "other",
+  "0x866B7898": "fpsRate",
+  "0x866B789A": "fpsRate",
+  "0x866B789C": "fpsRate",
+  "0x866B789E": "fpsRate",
+  "0x866B78A0": "fpsRate",
+  "0x866BF65E": "other",
+  "0x866DF866": "other",
+  "0x866DF868": "other",
+  "0x866DF88A": "other",
+  "0x866DF88C": "other",
+  "0x866DF890": "other",
+  "0x866DF892": "other",
+  "0x866DF896": "other",
+  "0x866DF898": "other",
+  "0x866DF8E6": "other",
+  "0x866DF8E8": "other",
+  "0x866DF93E": "other",
+  "0x866DF940": "other",
+  "0x86709AA8": "other",
+  "0x86709AAA": "other",
+  "0x86794EB0": "other",
+  "0x86794EB2": "other",
+  "0x86794EB4": "other",
+  "0x86794EB6": "other",
+  "0x86794F0E": "other",
+  "0x86794F10": "other",
+  "0x86794F1E": "other",
+  "0x86794F20": "other",
+  "0x86794F36": "other",
+  "0x86794F38": "other",
+  "0x8679FA9A": "other",
+  "0x8679FA9C": "other",
+  "0x867C936A": "other",
+  "0x867C936C": "other",
+  "0x867C936E": "other",
+  "0x867CD284": "other",
+  "0x867E7008": "codecBitrate",
+  "0x867E7010": "codecBitrate",
+  "0x867E7030": "codecBitrate",
+  "0x867E7038": "codecBitrate",
+  "0x867E7044": "codecBitrate",
+  "0x867E7048": "codecBitrate",
+  "0x867E705C": "codecBitrate",
+  "0x867E7074": "codecBitrate",
+  "0x867E707C": "codecBitrate",
+  "0x867E7080": "codecBitrate",
+  "0x867E70A4": "codecBitrate",
+  "0x867E70B0": "codecBitrate",
+  "0x867E70B8": "codecBitrate",
+  "0x867E70BC": "codecBitrate",
+  "0x867E70C0": "codecBitrate",
+  "0x867E70F8": "codecBitrate",
+  "0x867E7110": "codecBitrate",
+  "0x867E711C": "codecBitrate",
+  "0x868251F6": "codecBitrate",
+  "0x86825ABE": "fpsRate",
+  "0x86825AD0": "fpsRate",
+  "0x868261B6": "other",
+  "0x86A07DD8": "descTile",
+  "0x86A07E08": "descTile",
+  "0x86A07E10": "descTile",
+  "0x86A07E14": "descTile",
+  "0x86A08838": "codecBitrate",
+  "0x86A0883C": "codecBitrate",
+  "0x86A08840": "descTile",
+  "0x86A08844": "descTile",
+  "0x86A08868": "codecBitrate",
+  "0x86A08874": "descTile",
+  "0x86A0887C": "descTile",
+  "0x86A08880": "descTile",
+  "0x86A088AC": "codecBitrate",
+  "0x86A088B0": "codecBitrate",
+  "0x86A088B4": "descTile",
+  "0x86A088B8": "descTile",
+  "0x86A088DC": "codecBitrate",
+  "0x86A088E8": "descTile",
+  "0x86A088F0": "descTile",
+  "0x86A088F4": "descTile",
+  "0x86A08A7C": "codecBitrate",
+  "0x86A08A80": "codecBitrate",
+  "0x86A08A84": "descTile",
+  "0x86A08A88": "descTile",
+  "0x86A08A8C": "descTile",
+  "0x86A08AAC": "codecBitrate",
+  "0x86A08AB8": "descTile",
+  "0x86A08AC0": "descTile",
+  "0x86A08AC4": "descTile",
+  "0x86A08AF0": "codecBitrate",
+  "0x86A08AF4": "codecBitrate",
+  "0x86A08AF8": "descTile",
+  "0x86A08AFC": "descTile",
+  "0x86A08B20": "codecBitrate",
+  "0x86A08B2C": "descTile",
+  "0x86A08B34": "descTile",
+  "0x86A08B38": "descTile",
+  "0x86A08CC8": "descTile",
+  "0x86A08CCC": "descTile",
+  "0x86A08CFC": "descTile",
+  "0x86A08D04": "descTile",
+  "0x86A08D08": "descTile",
+  "0x86A08D34": "codecBitrate",
+  "0x86A08D38": "codecBitrate",
+  "0x86A08D3C": "descTile",
+  "0x86A08D40": "descTile",
+  "0x86A08D64": "codecBitrate",
+  "0x86A08D70": "descTile",
+  "0x86A08D78": "descTile",
+  "0x86A08D7C": "descTile",
+  "0x86A08DA8": "codecBitrate",
+  "0x86A08DAC": "codecBitrate",
+  "0x86A08DB0": "descTile",
+  "0x86A08DB4": "descTile",
+  "0x86A08DD8": "codecBitrate",
+  "0x86A08DE4": "descTile",
+  "0x86A08DEC": "descTile",
+  "0x86A08DF0": "descTile",
+  "0x86A08FEC": "codecBitrate",
+  "0x86A08FF0": "codecBitrate",
+  "0x86A08FF8": "descTile",
+  "0x86A0901C": "codecBitrate",
+  "0x86A09028": "descTile",
+  "0x86A09030": "descTile",
+  "0x86A09034": "descTile",
+  "0x86A090D4": "codecBitrate",
+  "0x86A090D8": "codecBitrate",
+  "0x86A09104": "codecBitrate",
+  "0x86A09148": "codecBitrate",
+  "0x86A0914C": "codecBitrate",
+  "0x86A09150": "descTile",
+  "0x86A09154": "descTile",
+  "0x86A09158": "descTile",
+  "0x86A09178": "codecBitrate",
+  "0x86A0917C": "descTile",
+  "0x86A09184": "descTile",
+  "0x86A0918C": "descTile",
+  "0x86A09190": "descTile",
+  "0x86A0E218": "descTile",
+  "0x86A0E21C": "descTile",
+  "0x86A0E2B0": "descTile",
+  "0x86A0E2B8": "descTile",
+  "0x86A0E2D8": "descTile",
+  "0x86A0E2E0": "descTile",
+  "0x86A0E338": "descTile",
+  "0x86A0E340": "descTile",
+  "0x86A10454": "descTile",
+  "0x86A10498": "descTile",
+  "0x86A1049C": "descTile",
+  "0x86A1052C": "descTile",
+  "0x86A10530": "descTile",
+  "0x86A10534": "descTile",
+  "0x86A10538": "descTile",
+  "0x86A1054C": "descTile",
+  "0x86A10554": "descTile",
+  "0x86A10558": "descTile",
+  "0x86A1055C": "descTile",
+  "0x86A10560": "descTile",
+  "0x86A105B4": "descTile",
+  "0x86A105B8": "descTile",
+  "0x86A105BC": "descTile",
+  "0x86A105C0": "descTile",
+  "0x86A105D4": "descTile",
+  "0x86A10618": "descTile",
+  "0x86A1061C": "descTile",
+  "0x86A106AC": "descTile",
+  "0x86A106B0": "descTile",
+  "0x86A106B4": "descTile",
+  "0x86A106B8": "descTile",
+  "0x86A106CC": "descTile",
+  "0x86A106D4": "descTile",
+  "0x86A106D8": "descTile",
+  "0x86A106DC": "descTile",
+  "0x86A106E0": "descTile",
+  "0x86A10734": "descTile",
+  "0x86A10738": "descTile",
+  "0x86A1073C": "descTile",
+  "0x86A10740": "descTile",
+  "0x86A10BD4": "descTile",
+  "0x86A10C18": "descTile",
+  "0x86A10C1C": "descTile",
+  "0x86A10CAC": "descTile",
+  "0x86A10CB0": "descTile",
+  "0x86A10CB4": "descTile",
+  "0x86A10CB8": "descTile",
+  "0x86A10CCC": "descTile",
+  "0x86A10CD4": "descTile",
+  "0x86A10CD8": "descTile",
+  "0x86A10CDC": "descTile",
+  "0x86A10CE0": "descTile",
+  "0x86A10D34": "descTile",
+  "0x86A10D38": "descTile",
+  "0x86A10D3C": "descTile",
+  "0x86A10D40": "descTile",
+  "0x86A10D54": "descTile",
+  "0x86A10D98": "descTile",
+  "0x86A10D9C": "descTile",
+  "0x86A10E2C": "descTile",
+  "0x86A10E30": "descTile",
+  "0x86A10E34": "descTile",
+  "0x86A10E38": "descTile",
+  "0x86A10E4C": "descTile",
+  "0x86A10E54": "descTile",
+  "0x86A10E58": "descTile",
+  "0x86A10E5C": "descTile",
+  "0x86A10E60": "descTile",
+  "0x86A10EB4": "descTile",
+  "0x86A10EB8": "descTile",
+  "0x86A10EBC": "descTile",
+  "0x86A10EC0": "descTile",
+  "0x86A11354": "descTile",
+  "0x86A11398": "descTile",
+  "0x86A1139C": "descTile",
+  "0x86A1142C": "descTile",
+  "0x86A11430": "descTile",
+  "0x86A11434": "descTile",
+  "0x86A11438": "descTile",
+  "0x86A1144C": "descTile",
+  "0x86A11454": "descTile",
+  "0x86A11458": "descTile",
+  "0x86A1145C": "descTile",
+  "0x86A11460": "descTile",
+  "0x86A114B4": "descTile",
+  "0x86A114B8": "descTile",
+  "0x86A114BC": "descTile",
+  "0x86A114C0": "descTile",
+  "0x86A114D4": "descTile",
+  "0x86A11518": "descTile",
+  "0x86A1151C": "descTile",
+  "0x86A115AC": "descTile",
+  "0x86A115B0": "descTile",
+  "0x86A115B4": "descTile",
+  "0x86A115B8": "descTile",
+  "0x86A115CC": "descTile",
+  "0x86A115D4": "descTile",
+  "0x86A115D8": "descTile",
+  "0x86A115DC": "descTile",
+  "0x86A115E0": "descTile",
+  "0x86A11634": "descTile",
+  "0x86A11638": "descTile",
+  "0x86A1163C": "descTile",
+  "0x86A11640": "descTile",
+  "0x86A11654": "descTile",
+  "0x86A11698": "descTile",
+  "0x86A1169C": "descTile",
+  "0x86A1172C": "descTile",
+  "0x86A11730": "descTile",
+  "0x86A11734": "descTile",
+  "0x86A11738": "descTile",
+  "0x86A1174C": "descTile",
+  "0x86A11754": "descTile",
+  "0x86A11758": "descTile",
+  "0x86A1175C": "descTile",
+  "0x86A11760": "descTile",
+  "0x86A117B4": "descTile",
+  "0x86A117B8": "descTile",
+  "0x86A117BC": "descTile",
+  "0x86A117C0": "descTile",
+  "0x86A11E18": "descTile",
+  "0x86A11E1C": "descTile",
+  "0x86A11EB0": "descTile",
+  "0x86A11EB8": "descTile",
+  "0x86A11ED8": "descTile",
+  "0x86A11EE0": "descTile",
+  "0x86A11F38": "descTile",
+  "0x86A11F40": "descTile",
+  "0x86A12254": "descTile",
+  "0x86A12298": "descTile",
+  "0x86A1229C": "descTile",
+  "0x86A1232C": "descTile",
+  "0x86A12330": "descTile",
+  "0x86A12334": "descTile",
+  "0x86A12338": "descTile",
+  "0x86A1234C": "descTile",
+  "0x86A12354": "descTile",
+  "0x86A12358": "descTile",
+  "0x86A1235C": "descTile",
+  "0x86A12360": "descTile",
+  "0x86A123B4": "descTile",
+  "0x86A123B8": "descTile",
+  "0x86A123BC": "descTile",
+  "0x86A123C0": "descTile",
+  "0x86E3D6DC": "codecBitrate",
+  "0x86E3DA50": "other",
+  "0x86E3DA54": "other",
+  "0x86E3DF00": "other",
+  "0x86FB0778": "menuUI",
+  "0x86FB077C": "menuUI",
+  "0x86FB0A56": "timingTG",
+  "0x86FB0A96": "timingTG",
+  "0x86FBA36C": "timingTG",
+  "0x86FBA390": "timingTG",
+  "0x86FBA4B4": "timingTG",
+  "0x86FBA4B8": "timingTG",
+  "0x86FBDD94": "timingTG",
+  "0x86FBDD98": "timingTG",
+  "0x86FBDDAC": "timingTG",
+  "0x86FBDDD0": "timingTG",
+  "0x86FBDDD4": "timingTG",
+  "0x86FBDDE8": "timingTG",
+  "0x86FBDE0C": "timingTG",
+  "0x86FBDE10": "timingTG",
+  "0x86FBDE24": "timingTG",
+  "0x86FC02A4": "fpsRate",
+  "0x86FC0360": "fpsRate",
+  "0x86FC03F0": "fpsRate",
+  "0x86FC03FC": "fpsRate",
+  "0x86FC0488": "fpsRate",
+  "0x86FC0490": "timingTG",
+  "0x870C5EB8": "other",
+  "0x870C5EBC": "other",
+  "0x870C6F5C": "other",
+  "0x870DD200": "menuUI",
+  "0x87451C64": "fpsRate",
+  "0x8745264C": "fpsRate",
+  "0x87452BFC": "fpsRate",
+  "0x874538E4": "fpsRate",
+  "0x87453FD4": "fpsRate",
+  "0x87454B5C": "fpsRate",
+  "0x8746F3C4": "fpsRate",
+  "0x874DBE16": "labelString",
+  "0x874DBE18": "labelString",
+  "0x874DBE1C": "labelString",
+  "0x874DBE20": "labelString",
+  "0x874DBE22": "labelString",
+  "0x874DBE24": "labelString",
+  "0x874DBE26": "labelString",
+  "0x874DBE96": "labelString",
+  "0x874DBE98": "labelString",
+  "0x874DBE9A": "labelString",
+  "0x874DBE9C": "labelString",
+  "0x874DBEA0": "labelString",
+  "0x874DBEA2": "labelString",
+  "0x874DBEA4": "labelString",
+  "0x874DBEA6": "labelString",
+  "0x874DBEA8": "labelString",
+  "0x874DBEAA": "labelString",
+  "0x874DBEAC": "labelString",
+  "0x874DBEAE": "labelString",
+  "0x874DBEB0": "labelString",
+  "0x874DBEB6": "labelString",
+  "0x874DBEBA": "labelString",
+  "0x874DBEBC": "labelString",
+  "0x874DBF1C": "labelString",
+  "0x874DBF1E": "labelString",
+  "0x874DBF20": "labelString",
+  "0x874DBF22": "labelString",
+  "0x874DBF26": "labelString",
+  "0x874DBF28": "labelString",
+  "0x874DBF2A": "labelString",
+  "0x874DBF2C": "labelString",
+  "0x874DBF2E": "labelString",
+  "0x874DBF30": "labelString",
+  "0x874DBF32": "labelString",
+  "0x874DBF34": "labelString",
+  "0x874DBF36": "labelString",
+  "0x874DBF38": "labelString",
+  "0x874DBF3A": "labelString",
+  "0x874DBF3C": "labelString",
+  "0x874DBF3E": "labelString",
+  "0x874DBF40": "labelString",
+  "0x874DBF42": "labelString",
+  "0x874DBF44": "labelString",
+  "0x874DBF46": "labelString",
+  "0x874DBFFA": "labelString",
+  "0x874DBFFC": "labelString",
+  "0x874DBFFE": "labelString",
+  "0x874DC000": "labelString",
+  "0x874DC004": "labelString",
+  "0x874DC006": "labelString",
+  "0x874DC008": "labelString",
+  "0x874DC00C": "labelString",
+  "0x874DC00E": "labelString",
+  "0x874DC010": "labelString",
+  "0x874DC012": "labelString",
+  "0x874DC014": "labelString",
+  "0x874DC016": "labelString",
+  "0x874DC018": "labelString",
+  "0x874DC01A": "labelString",
+  "0x874DC01C": "labelString",
+  "0x874DC01E": "labelString",
+  "0x874DC020": "labelString",
+  "0x874DC022": "labelString",
+  "0x874DC024": "labelString",
+  "0x874DC032": "labelString",
+  "0x874DC034": "labelString",
+  "0x874DC038": "labelString",
+  "0x874DC03A": "labelString",
+  "0x874DC03E": "labelString",
+  "0x874DC040": "labelString",
+  "0x874DC042": "labelString",
+  "0x874DC044": "labelString",
+  "0x874DC046": "labelString",
+  "0x874DC048": "labelString",
+  "0x874DC04A": "labelString",
+  "0x874DC04C": "labelString",
+  "0x874DC050": "labelString",
+  "0x874DC052": "labelString",
+  "0x874DC0C4": "labelString",
+  "0x874DC0C8": "labelString",
+  "0x874DC0CA": "labelString",
+  "0x874DC0CC": "labelString",
+  "0x874DC0CE": "labelString",
+  "0x874DC0D0": "labelString",
+  "0x874DC0D2": "labelString",
+  "0x874DC0D4": "labelString",
+  "0x874DC0D6": "labelString",
+  "0x874DC0DA": "labelString",
+  "0x874DC0DC": "labelString",
+  "0x874DC16C": "labelString",
+  "0x874DC16E": "labelString",
+  "0x874DC170": "labelString",
+  "0x874DC174": "labelString",
+  "0x874DC176": "labelString",
+  "0x874DC178": "labelString",
+  "0x874DC17E": "labelString",
+  "0x874DC180": "labelString",
+  "0x874DC182": "labelString",
+  "0x874DC184": "labelString",
+  "0x874DC1F0": "labelString",
+  "0x874DC1F2": "labelString",
+  "0x874DC1F4": "labelString",
+  "0x874DC1F6": "labelString",
+  "0x874DC1FA": "labelString",
+  "0x874DC1FC": "labelString",
+  "0x874DC1FE": "labelString",
+  "0x874DC202": "labelString",
+  "0x874DC206": "labelString",
+  "0x874DC208": "labelString",
+  "0x874DC20A": "labelString",
+  "0x874DC20C": "labelString",
+  "0x874DC20E": "labelString",
+  "0x874DC210": "labelString",
+  "0x874DC212": "labelString",
+  "0x874DC214": "labelString",
+  "0x874DC218": "labelString",
+  "0x874DC21A": "labelString",
+  "0x874DC4C6": "labelString",
+  "0x874DC4CA": "labelString",
+  "0x874DC4D0": "labelString",
+  "0x874DC4D2": "labelString",
+  "0x874DC4D4": "labelString",
+  "0x874DC4D8": "labelString",
+  "0x874DC4DA": "labelString",
+  "0x874DC4DC": "labelString",
+  "0x874DC4DE": "labelString",
+  "0x874DC4E0": "labelString",
+  "0x874DC4E2": "labelString",
+  "0x874DC4E4": "labelString",
+  "0x874DC4E6": "labelString",
+  "0x874DC4E8": "labelString",
+  "0x874DC4EA": "labelString",
+  "0x874DC4EC": "labelString",
+  "0x874DC4EE": "labelString",
+  "0x874DC4F0": "labelString",
+  "0x877C1820": "other",
+  "0x877C1822": "other",
+  "0x877C1E9E": "other",
+  "0x877C1EA0": "other",
+  "0x877C20BE": "other",
+  "0x877C20C0": "other",
+  "0x877C20C4": "other",
+  "0x877C20C6": "other",
+  "0x877C20E4": "other",
+  "0x877C20E6": "other",
+  "0x878945EE": "fpsRate",
+  "0x88AA5500": "other",
+  "0x88AA5504": "other",
+  "0x88AA65A4": "other"
+ },
+ "v23CompleteTemplate": {
+  "feature": "3K Open Gate (OG48/OG60)",
+  "familiesTouched": [
+   "menuUI",
+   "whitelist",
+   "descTile",
+   "codecBitrate",
+   "fpsRate",
+   "timingTG",
+   "labelString",
+   "other"
+  ],
+  "missing": [
+   "icon"
+  ],
+  "writeCount": 150
+ },
+ "ambiguous": [
+  {
+   "addr": "0x8649DA0C",
+   "candidates": [
+    "fpsRate",
+    "codecBitrate"
+   ],
+   "why": "0x8649Dxxx admission/routing table region. NTSC_FPS_ADMIT words (kb/01: \"sensor-clock mirror pairs ... admit the new frame rates\"); the same region also holds v2.3 ROUTE mux words. Table name vs region disagree."
+  },
+  {
+   "addr": "0x8649DAC6",
+   "candidates": [
+    "fpsRate",
+    "codecBitrate"
+   ],
+   "why": "0x8649Dxxx admission/routing table region. NTSC_FPS_ADMIT words (kb/01: \"sensor-clock mirror pairs ... admit the new frame rates\"); the same region also holds v2.3 ROUTE mux words. Table name vs region disagree."
+  },
+  {
+   "addr": "0x8649DB2C",
+   "candidates": [
+    "fpsRate",
+    "codecBitrate"
+   ],
+   "why": "0x8649Dxxx admission/routing table region. NTSC_FPS_ADMIT words (kb/01: \"sensor-clock mirror pairs ... admit the new frame rates\"); the same region also holds v2.3 ROUTE mux words. Table name vs region disagree."
+  },
+  {
+   "addr": "0x8649DBDA",
+   "candidates": [
+    "fpsRate",
+    "codecBitrate"
+   ],
+   "why": "0x8649Dxxx admission/routing table region. NTSC_FPS_ADMIT words (kb/01: \"sensor-clock mirror pairs ... admit the new frame rates\"); the same region also holds v2.3 ROUTE mux words. Table name vs region disagree."
+  },
+  {
+   "addr": "0x8649E406",
+   "candidates": [
+    "fpsRate",
+    "codecBitrate"
+   ],
+   "why": "0x8649Dxxx admission/routing table region. NTSC_FPS_ADMIT words (kb/01: \"sensor-clock mirror pairs ... admit the new frame rates\"); the same region also holds v2.3 ROUTE mux words. Table name vs region disagree."
+  },
+  {
+   "addr": "0x8649DACA",
+   "candidates": [
+    "codecBitrate",
+    "fpsRate"
+   ],
+   "why": "v2.3 names these tables S35_UHD48_ROUTE/CS_C4K48_ROUTE (qid->encoder-pipeline mux words, kb/10 s4); kb/01 (v2.2.1 era) called the same site 0x8649DB08 \"fps-admit\". Classified codecBitrate per v2.3 naming."
+  },
+  {
+   "addr": "0x8649DB08",
+   "candidates": [
+    "codecBitrate",
+    "fpsRate"
+   ],
+   "why": "v2.3 names these tables S35_UHD48_ROUTE/CS_C4K48_ROUTE (qid->encoder-pipeline mux words, kb/10 s4); kb/01 (v2.2.1 era) called the same site 0x8649DB08 \"fps-admit\". Classified codecBitrate per v2.3 naming."
+  },
+  {
+   "addr": "0x8649DB30",
+   "candidates": [
+    "codecBitrate",
+    "fpsRate"
+   ],
+   "why": "v2.3 names these tables S35_UHD48_ROUTE/CS_C4K48_ROUTE (qid->encoder-pipeline mux words, kb/10 s4); kb/01 (v2.2.1 era) called the same site 0x8649DB08 \"fps-admit\". Classified codecBitrate per v2.3 naming."
+  },
+  {
+   "addr": "0x8649DB6C",
+   "candidates": [
+    "codecBitrate",
+    "fpsRate"
+   ],
+   "why": "v2.3 names these tables S35_UHD48_ROUTE/CS_C4K48_ROUTE (qid->encoder-pipeline mux words, kb/10 s4); kb/01 (v2.2.1 era) called the same site 0x8649DB08 \"fps-admit\". Classified codecBitrate per v2.3 naming."
+  },
+  {
+   "addr": "0x86FB0A56",
+   "candidates": [
+    "timingTG",
+    "fpsRate"
+   ],
+   "why": "TRUE48_LUT 4795->4800. Sits in the 0x86FB TG region (kb/10: \"same table family\" as the TG pointers) but the value is fps-shaped; kb/01 calls it \"exact 48.00 rate\". Classified timingTG per region."
+  },
+  {
+   "addr": "0x86FB0A96",
+   "candidates": [
+    "timingTG",
+    "fpsRate"
+   ],
+   "why": "TRUE48_LUT 4795->4800, second word. Same ambiguity as 0x86FB0A56."
+  },
+  {
+   "addr": "0x86FC0488",
+   "candidates": [
+    "fpsRate",
+    "timingTG"
+   ],
+   "why": "OG48_U32 \"halving value\" 14->7. Classified fpsRate (0x86FC fps-word neighborhood; stock 0x000E anchor); kb/10 reads it as a 2x line-skip/divider for binned readout (timing-ish)."
+  },
+  {
+   "addr": "0x86FC0490",
+   "candidates": [
+    "timingTG",
+    "fpsRate"
+   ],
+   "why": "OG48_U32 pointer redirect 0x06FBE968->0x070DE728 (\"new cached route/timing blob\", kb/10). Classified timingTG (pointer-redirect shape like the TG base); lives in the 0x86FC fps-word region."
+  },
+  {
+   "addr": "0x86FB0778",
+   "candidates": [
+    "menuUI",
+    "timingTG"
+   ],
+   "why": "DIR1 pointer+count redirect (S35_UHD48_DIR1_U32, count word at 0x86FB077C) inside the 0x86FB region; kb/10 s2.2 lists it as a candidate location for the 3K-OG sensor-mode selector. Classified menuUI (directory redirect)."
+  },
+  {
+   "addr": "0x86FB077C",
+   "candidates": [
+    "menuUI",
+    "timingTG"
+   ],
+   "why": "DIR1 record-count word 39->41; same ambiguity as 0x86FB0778."
+  },
+  {
+   "addr": "0x86E3DF00",
+   "candidates": [
+    "other",
+    "timingTG"
+   ],
+   "why": "OG48_U32 word 2->9, semantics unresolved [kb/10 open item: \"mode/config word\"]. The 0x86E3Dxxx region also holds PAL25_U32 config words. Classified other."
+  }
+ ]
+}
