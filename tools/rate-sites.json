@@ -1,0 +1,596 @@
+{
+ "source": "repos/Lumix_S5/dumps/program_0x86280000.bin sha256 7ae16508...21e4",
+ "rule": "a site is a rate word iff its firmware stock halfword is a rate the FW's mode table itself contains",
+ "sites": [
+  {
+   "addr": "0x86fc0288",
+   "stockHalf": 2997,
+   "class": 1,
+   "entry": "0x86fc0280",
+   "fpsx100": 2997
+  },
+  {
+   "addr": "0x86fc0294",
+   "stockHalf": 2500,
+   "class": 1,
+   "entry": "0x86fc028c",
+   "fpsx100": 2500
+  },
+  {
+   "addr": "0x86fc02a0",
+   "stockHalf": 2398,
+   "class": 1,
+   "entry": "0x86fc0298",
+   "fpsx100": 2398
+  },
+  {
+   "addr": "0x86fc02ac",
+   "stockHalf": 2400,
+   "class": 1,
+   "entry": "0x86fc02a4",
+   "fpsx100": 2400
+  },
+  {
+   "addr": "0x86fc02b8",
+   "stockHalf": 5994,
+   "class": 2,
+   "entry": "0x86fc02b0",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc02c4",
+   "stockHalf": 5000,
+   "class": 2,
+   "entry": "0x86fc02bc",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc02d0",
+   "stockHalf": 4795,
+   "class": 2,
+   "entry": "0x86fc02c8",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc02dc",
+   "stockHalf": 4800,
+   "class": 2,
+   "entry": "0x86fc02d4",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc02e8",
+   "stockHalf": 5994,
+   "class": 3,
+   "entry": "0x86fc02e0",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc02f4",
+   "stockHalf": 5000,
+   "class": 3,
+   "entry": "0x86fc02ec",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc0300",
+   "stockHalf": 4795,
+   "class": 3,
+   "entry": "0x86fc02f8",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc030c",
+   "stockHalf": 4800,
+   "class": 3,
+   "entry": "0x86fc0304",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc0318",
+   "stockHalf": 5994,
+   "class": 4,
+   "entry": "0x86fc0310",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc0324",
+   "stockHalf": 5000,
+   "class": 4,
+   "entry": "0x86fc031c",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc0330",
+   "stockHalf": 5994,
+   "class": 5,
+   "entry": "0x86fc0328",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc033c",
+   "stockHalf": 23977,
+   "class": 6,
+   "entry": "0x86fc0334",
+   "fpsx100": 23977
+  },
+  {
+   "addr": "0x86fc0348",
+   "stockHalf": 11988,
+   "class": 6,
+   "entry": "0x86fc0340",
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc0354",
+   "stockHalf": 5994,
+   "class": 6,
+   "entry": "0x86fc034c",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc0360",
+   "stockHalf": 5994,
+   "class": 7,
+   "entry": "0x86fc0358",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc036c",
+   "stockHalf": 5994,
+   "class": 8,
+   "entry": "0x86fc0364",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc0378",
+   "stockHalf": 11988,
+   "class": 8,
+   "entry": "0x86fc0370",
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc0384",
+   "stockHalf": 11909,
+   "class": 8,
+   "entry": "0x86fc037c",
+   "fpsx100": 11909
+  },
+  {
+   "addr": "0x86fc0390",
+   "stockHalf": 5000,
+   "class": 8,
+   "entry": "0x86fc0388",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc039c",
+   "stockHalf": 4795,
+   "class": 8,
+   "entry": "0x86fc0394",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc03a8",
+   "stockHalf": 4800,
+   "class": 8,
+   "entry": "0x86fc03a0",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc03b4",
+   "stockHalf": 47952,
+   "class": 9,
+   "entry": "0x86fc03ac",
+   "fpsx100": 47952
+  },
+  {
+   "addr": "0x86fc03c0",
+   "stockHalf": 2997,
+   "class": 10,
+   "entry": "0x86fc03b8",
+   "fpsx100": 2997
+  },
+  {
+   "addr": "0x86fc03cc",
+   "stockHalf": 5994,
+   "class": 10,
+   "entry": "0x86fc03c4",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc03d8",
+   "stockHalf": 3467,
+   "class": 10,
+   "entry": "0x86fc03d0",
+   "fpsx100": 3467
+  },
+  {
+   "addr": "0x86fc03e4",
+   "stockHalf": 5994,
+   "class": 11,
+   "entry": "0x86fc03dc",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc03f0",
+   "stockHalf": 5000,
+   "class": 11,
+   "entry": "0x86fc03e8",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc03fc",
+   "stockHalf": 4795,
+   "class": 11,
+   "entry": "0x86fc03f4",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc0408",
+   "stockHalf": 4800,
+   "class": 11,
+   "entry": "0x86fc0400",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc0414",
+   "stockHalf": 2997,
+   "class": 12,
+   "entry": "0x86fc040c",
+   "fpsx100": 2997
+  },
+  {
+   "addr": "0x86fc0420",
+   "stockHalf": 5000,
+   "class": 12,
+   "entry": "0x86fc0418",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc042c",
+   "stockHalf": 4795,
+   "class": 12,
+   "entry": "0x86fc0424",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc0438",
+   "stockHalf": 4800,
+   "class": 12,
+   "entry": "0x86fc0430",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc0444",
+   "stockHalf": 5994,
+   "class": 13,
+   "entry": "0x86fc043c",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc0480",
+   "stockHalf": 5000,
+   "class": 14,
+   "entry": "0x86fc0478",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc048c",
+   "stockHalf": 4795,
+   "class": 14,
+   "entry": "0x86fc0484",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc0498",
+   "stockHalf": 4800,
+   "class": 14,
+   "entry": "0x86fc0490",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc04a4",
+   "stockHalf": 11988,
+   "class": 5,
+   "entry": "0x86fc049c",
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc04b0",
+   "stockHalf": 11988,
+   "class": 17,
+   "entry": "0x86fc04a8",
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc04bc",
+   "stockHalf": 17982,
+   "class": 15,
+   "entry": "0x86fc04b4",
+   "fpsx100": 17982
+  },
+  {
+   "addr": "0x86fc04c8",
+   "stockHalf": 15000,
+   "class": 15,
+   "entry": "0x86fc04c0",
+   "fpsx100": 15000
+  },
+  {
+   "addr": "0x86fc04d4",
+   "stockHalf": 11988,
+   "class": 16,
+   "entry": "0x86fc04cc",
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc04e0",
+   "stockHalf": 10000,
+   "class": 16,
+   "entry": "0x86fc04d8",
+   "fpsx100": 10000
+  },
+  {
+   "addr": "0x86fc04ec",
+   "stockHalf": 14985,
+   "class": 16,
+   "entry": "0x86fc04e4",
+   "fpsx100": 14985
+  },
+  {
+   "addr": "0x86fc04f8",
+   "stockHalf": 12500,
+   "class": 16,
+   "entry": "0x86fc04f0",
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc0504",
+   "stockHalf": 5994,
+   "class": 18,
+   "entry": "0x86fc04fc",
+   "fpsx100": 5994
+  },
+  {
+   "addr": "0x86fc0510",
+   "stockHalf": 5000,
+   "class": 18,
+   "entry": "0x86fc0508",
+   "fpsx100": 5000
+  },
+  {
+   "addr": "0x86fc051c",
+   "stockHalf": 4795,
+   "class": 18,
+   "entry": "0x86fc0514",
+   "fpsx100": 4795
+  },
+  {
+   "addr": "0x86fc0528",
+   "stockHalf": 4800,
+   "class": 18,
+   "entry": "0x86fc0520",
+   "fpsx100": 4800
+  },
+  {
+   "addr": "0x86fc0534",
+   "stockHalf": 17982,
+   "class": 19,
+   "entry": "0x86fc052c",
+   "fpsx100": 17982
+  },
+  {
+   "addr": "0x86fc0540",
+   "stockHalf": 15000,
+   "class": 19,
+   "entry": "0x86fc0538",
+   "fpsx100": 15000
+  },
+  {
+   "addr": "0x86fc054c",
+   "stockHalf": 14985,
+   "class": 20,
+   "entry": "0x86fc0544",
+   "fpsx100": 14985
+  },
+  {
+   "addr": "0x86fc0558",
+   "stockHalf": 12500,
+   "class": 20,
+   "entry": "0x86fc0550",
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc0564",
+   "stockHalf": 14985,
+   "class": 21,
+   "entry": "0x86fc055c",
+   "fpsx100": 14985
+  },
+  {
+   "addr": "0x86fc0570",
+   "stockHalf": 12500,
+   "class": 21,
+   "entry": "0x86fc0568",
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc057c",
+   "stockHalf": 11988,
+   "class": 22,
+   "entry": "0x86fc0574",
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc0588",
+   "stockHalf": 10000,
+   "class": 22,
+   "entry": "0x86fc0580",
+   "fpsx100": 10000
+  },
+  {
+   "addr": "0x86fc06e0",
+   "stockHalf": 10000,
+   "class": null,
+   "entry": null,
+   "fpsx100": 10000
+  },
+  {
+   "addr": "0x86fc0710",
+   "stockHalf": 11988,
+   "class": null,
+   "entry": null,
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc0720",
+   "stockHalf": 12500,
+   "class": null,
+   "entry": null,
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc0760",
+   "stockHalf": 15000,
+   "class": null,
+   "entry": null,
+   "fpsx100": 15000
+  },
+  {
+   "addr": "0x86fc07b0",
+   "stockHalf": 17982,
+   "class": null,
+   "entry": null,
+   "fpsx100": 17982
+  },
+  {
+   "addr": "0x86fc0800",
+   "stockHalf": 2997,
+   "class": null,
+   "entry": null,
+   "fpsx100": 2997
+  },
+  {
+   "addr": "0x86fc0a90",
+   "stockHalf": 10000,
+   "class": null,
+   "entry": null,
+   "fpsx100": 10000
+  },
+  {
+   "addr": "0x86fc0ac0",
+   "stockHalf": 11988,
+   "class": null,
+   "entry": null,
+   "fpsx100": 11988
+  },
+  {
+   "addr": "0x86fc0ad0",
+   "stockHalf": 12500,
+   "class": null,
+   "entry": null,
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc0b10",
+   "stockHalf": 15000,
+   "class": null,
+   "entry": null,
+   "fpsx100": 15000
+  },
+  {
+   "addr": "0x86fc0b60",
+   "stockHalf": 17982,
+   "class": null,
+   "entry": null,
+   "fpsx100": 17982
+  },
+  {
+   "addr": "0x86fc0b70",
+   "stockHalf": 17982,
+   "class": null,
+   "entry": null,
+   "fpsx100": 17982
+  },
+  {
+   "addr": "0x86fc0b80",
+   "stockHalf": 15000,
+   "class": null,
+   "entry": null,
+   "fpsx100": 15000
+  },
+  {
+   "addr": "0x86fc0b90",
+   "stockHalf": 14985,
+   "class": null,
+   "entry": null,
+   "fpsx100": 14985
+  },
+  {
+   "addr": "0x86fc0ba0",
+   "stockHalf": 12500,
+   "class": null,
+   "entry": null,
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc0bb0",
+   "stockHalf": 17982,
+   "class": null,
+   "entry": null,
+   "fpsx100": 17982
+  },
+  {
+   "addr": "0x86fc0bc0",
+   "stockHalf": 15000,
+   "class": null,
+   "entry": null,
+   "fpsx100": 15000
+  },
+  {
+   "addr": "0x86fc0bd0",
+   "stockHalf": 14985,
+   "class": null,
+   "entry": null,
+   "fpsx100": 14985
+  },
+  {
+   "addr": "0x86fc0be0",
+   "stockHalf": 12500,
+   "class": null,
+   "entry": null,
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fc0bf0",
+   "stockHalf": 14985,
+   "class": null,
+   "entry": null,
+   "fpsx100": 14985
+  },
+  {
+   "addr": "0x86fc0c00",
+   "stockHalf": 12500,
+   "class": null,
+   "entry": null,
+   "fpsx100": 12500
+  },
+  {
+   "addr": "0x86fb0a56",
+   "stockHalf": 4795,
+   "class": null,
+   "entry": null,
+   "fpsx100": null,
+   "note": "exact-rate LUT"
+  },
+  {
+   "addr": "0x86fb0a96",
+   "stockHalf": 4795,
+   "class": null,
+   "entry": null,
+   "fpsx100": null,
+   "note": "exact-rate LUT"
+  }
+ ]
+}
